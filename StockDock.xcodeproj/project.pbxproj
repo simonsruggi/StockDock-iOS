@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1100C2A7FEC106D48341626D /* StockDockCore in Frameworks */ = {isa = PBXBuildFile; productRef = F808A6EEA0C1769E0603279D /* StockDockCore */; };
+		9C474299CCFC111F135CE20D /* StockDockWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 362F1A395E983F3377DC9712 /* StockDockWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A2F5AA9D12EA72DB1953517 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7EF96B958AD0B5639826D646 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99CD18BF4584D9BD4A1F9368;
+			remoteInfo = StockDockWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EE1C0DCC5AF3D6691E393D53 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9C474299CCFC111F135CE20D /* StockDockWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		362F1A395E983F3377DC9712 /* StockDockWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = StockDockWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A855F68AA1A75CE6EF1680B7 /* StockDockCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = StockDockCore; path = ../StockDockCore; sourceTree = SOURCE_ROOT; };
+		D776EAE8D2D962B7117D82C2 /* StockDock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StockDock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		01EE1A6E4ECA82376AFE0211 /* Exceptions for "Sources" folder in "StockDock" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				StockDock.entitlements,
+			);
+			target = 131DBBDDFC274D9ABD0A5014 /* StockDock */;
+		};
+		58170FFF113D396D072F1369 /* Exceptions for "Widget" folder in "StockDockWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				StockDockWidget.entitlements,
+			);
+			target = 99CD18BF4584D9BD4A1F9368 /* StockDockWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1AA109264BFA89EB2EFFDE59 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4674A769EDEF4E1957F6F756 /* Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				58170FFF113D396D072F1369 /* Exceptions for "Widget" folder in "StockDockWidget" target */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		7C031C1EE5B918E5014F6C03 /* Sources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				01EE1A6E4ECA82376AFE0211 /* Exceptions for "Sources" folder in "StockDock" target */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE9362E0BDAC172465582B1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1100C2A7FEC106D48341626D /* StockDockCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3EB0E30553271BC0EB71C5E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D776EAE8D2D962B7117D82C2 /* StockDock.app */,
+				362F1A395E983F3377DC9712 /* StockDockWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		62C4FC3A029E23B4DFEBA779 = {
+			isa = PBXGroup;
+			children = (
+				6D3026707E8EED727C371CD7 /* Packages */,
+				1AA109264BFA89EB2EFFDE59 /* Shared */,
+				7C031C1EE5B918E5014F6C03 /* Sources */,
+				4674A769EDEF4E1957F6F756 /* Widget */,
+				3EB0E30553271BC0EB71C5E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D3026707E8EED727C371CD7 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				A855F68AA1A75CE6EF1680B7 /* StockDockCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		131DBBDDFC274D9ABD0A5014 /* StockDock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 207EDFB87FF011E97DB60863 /* Build configuration list for PBXNativeTarget "StockDock" */;
+			buildPhases = (
+				4144832C45AD5532D0E7B5E3 /* Sources */,
+				4787579DCFA0841C4559637A /* Resources */,
+				EE9362E0BDAC172465582B1E /* Frameworks */,
+				EE1C0DCC5AF3D6691E393D53 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1E56ABFD7DDC2C9DBEB89D7B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7C031C1EE5B918E5014F6C03 /* Sources */,
+				1AA109264BFA89EB2EFFDE59 /* Shared */,
+			);
+			name = StockDock;
+			packageProductDependencies = (
+				F808A6EEA0C1769E0603279D /* StockDockCore */,
+			);
+			productName = StockDock;
+			productReference = D776EAE8D2D962B7117D82C2 /* StockDock.app */;
+			productType = "com.apple.product-type.application";
+		};
+		99CD18BF4584D9BD4A1F9368 /* StockDockWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1F10117F61AA3F894AEC493C /* Build configuration list for PBXNativeTarget "StockDockWidget" */;
+			buildPhases = (
+				299E5147A4107AB09FC168B4 /* Sources */,
+				9CB5A9D005DF2F78C0491C9C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1AA109264BFA89EB2EFFDE59 /* Shared */,
+				4674A769EDEF4E1957F6F756 /* Widget */,
+			);
+			name = StockDockWidget;
+			productName = StockDockWidget;
+			productReference = 362F1A395E983F3377DC9712 /* StockDockWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7EF96B958AD0B5639826D646 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					131DBBDDFC274D9ABD0A5014 = {
+						DevelopmentTeam = M6TP9DBCVL;
+					};
+					99CD18BF4584D9BD4A1F9368 = {
+						DevelopmentTeam = M6TP9DBCVL;
+					};
+				};
+			};
+			buildConfigurationList = 590C6D6E6E6898A9BAC4243F /* Build configuration list for PBXProject "StockDock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				de,
+				es,
+				fr,
+				it,
+			);
+			mainGroup = 62C4FC3A029E23B4DFEBA779;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				73B134051E2FB1A01F3A2FA5 /* XCLocalSwiftPackageReference "StockDockCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3EB0E30553271BC0EB71C5E7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				131DBBDDFC274D9ABD0A5014 /* StockDock */,
+				99CD18BF4584D9BD4A1F9368 /* StockDockWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4787579DCFA0841C4559637A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB5A9D005DF2F78C0491C9C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		299E5147A4107AB09FC168B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4144832C45AD5532D0E7B5E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1E56ABFD7DDC2C9DBEB89D7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99CD18BF4584D9BD4A1F9368 /* StockDockWidget */;
+			targetProxy = 1A2F5AA9D12EA72DB1953517 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A5DDC40D413FF76AF34BDCC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/StockDockWidget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stockdock.app.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		438348314FF70335C130A875 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/StockDock.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stockdock.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		993D8E0818856666A5C735DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 73;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = M6TP9DBCVL;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		ACD09FE52932E23695225C61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 73;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = M6TP9DBCVL;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.2.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		C3FE84196B13746001B84D92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/StockDockWidget.entitlements;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stockdock.app.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CDC2EE0DBD171E694BAF2C53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/StockDock.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.stockdock.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F10117F61AA3F894AEC493C /* Build configuration list for PBXNativeTarget "StockDockWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A5DDC40D413FF76AF34BDCC /* Debug */,
+				C3FE84196B13746001B84D92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		207EDFB87FF011E97DB60863 /* Build configuration list for PBXNativeTarget "StockDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				438348314FF70335C130A875 /* Debug */,
+				CDC2EE0DBD171E694BAF2C53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		590C6D6E6E6898A9BAC4243F /* Build configuration list for PBXProject "StockDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ACD09FE52932E23695225C61 /* Debug */,
+				993D8E0818856666A5C735DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		73B134051E2FB1A01F3A2FA5 /* XCLocalSwiftPackageReference "StockDockCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../StockDockCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F808A6EEA0C1769E0603279D /* StockDockCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = StockDockCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7EF96B958AD0B5639826D646 /* Project object */;
+}

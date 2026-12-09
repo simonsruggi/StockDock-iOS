@@ -1,0 +1,54 @@
+DEFINE SCHEMA
+
+RECORD TYPE Portfolio (
+    name       STRING,
+    GRANT WRITE TO "_creator",
+    GRANT CREATE TO "_creator",
+    GRANT READ TO "_creator"
+);
+
+RECORD TYPE Holding (
+    portfolioID  STRING,
+    symbol       STRING,
+    quantity     DOUBLE,
+    avgPrice     DOUBLE,
+    purchaseDate TIMESTAMP,
+    leverage     DOUBLE,
+    costRate     DOUBLE,
+    costRateCurrency STRING,
+    GRANT WRITE TO "_creator",
+    GRANT CREATE TO "_creator",
+    GRANT READ TO "_creator"
+);
+
+RECORD TYPE WatchlistItem (
+    symbol    STRING,
+    order     INT64,
+    assetType STRING,
+    GRANT WRITE TO "_creator",
+    GRANT CREATE TO "_creator",
+    GRANT READ TO "_creator"
+);
+
+RECORD TYPE Settings (
+    preferredCurrency  STRING,
+    stockPriceCurrency STRING,
+    showExtendedHours  INT64,
+    appearanceRaw      STRING,
+    showNewsTab        INT64,
+    percentDecimals    INT64,
+    valueDecimals      INT64,
+    advancedPositions  INT64,
+    watchlistSort      STRING,
+    showCompanyName    INT64,
+    showDayRange       INT64,
+    show52WeekBar      INT64,
+    showAbsoluteChange INT64,
+    gainColorHex       STRING,
+    lossColorHex       STRING,
+    discordEnabled     INT64,
+    discordWebhookURL  STRING,
+    GRANT WRITE TO "_creator",
+    GRANT CREATE TO "_creator",
+    GRANT READ TO "_creator"
+);
