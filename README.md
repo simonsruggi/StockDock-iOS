@@ -40,6 +40,8 @@ app](https://github.com/simonsruggi/StockDock).
 - **Home Screen widgets** — two of them, small or medium: **Watchlist** (your
   top symbols with price and day change) and **Portfolio** (total value and
   today's change, hidden when you hide balances).
+
+  <img src="docs/screenshots/widgets.png" width="360" alt="Watchlist and Portfolio widgets on the Home Screen">
 - **Hide balances** — the eye button in the value card hides the total value
   (and the chart's value axis) in the app and in the portfolio widget.
 - **Backup** — Settings → Backup exports the whole document (watchlist,
