@@ -53,6 +53,7 @@ struct StockDockApp: App {
     var body: some Scene {
         WindowGroup {
             RootView()
+                .modifier(CloudPromptModifier())
                 .environmentObject(StorageService.shared)
                 .environmentObject(StockService.shared)
         }

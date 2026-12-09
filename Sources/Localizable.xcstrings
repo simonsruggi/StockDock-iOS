@@ -103,6 +103,34 @@
     "%lld": {
       "shouldTranslate": false
     },
+    "%lld changes made on another device have arrived. Do you want to sync them?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Änderungen von einem anderen Gerät sind angekommen. Möchtest du sie synchronisieren?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Han llegado %lld cambios hechos en otro dispositivo. ¿Quieres sincronizarlos?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld modifications faites sur un autre appareil sont arrivées. Voulez-vous les synchroniser ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sono arrivate %lld modifiche fatte su un altro dispositivo. Vuoi sincronizzarle?"
+          }
+        }
+      }
+    },
     "%lld points from %@ to %@. %@ %@%%. Low %@, high %@.": {
       "extractionState": "manual",
       "localizations": {
@@ -458,6 +486,34 @@
           "stringUnit": {
             "state": "translated",
             "value": "Un backup contiene watchlist, portafogli, avvisi e impostazioni: tutto quello che serve per passare a un nuovo iPhone. L'importazione riconosce da sola il tipo di file scelto."
+          }
+        }
+      }
+    },
+    "A change made on another device has arrived. Do you want to sync it?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Änderung von einem anderen Gerät ist angekommen. Möchtest du sie synchronisieren?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ha llegado un cambio hecho en otro dispositivo. ¿Quieres sincronizarlo?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une modification faite sur un autre appareil est arrivée. Voulez-vous la synchroniser ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È arrivata una modifica fatta su un altro dispositivo. Vuoi sincronizzarla?"
           }
         }
       }
@@ -1096,6 +1152,34 @@
           "stringUnit": {
             "state": "translated",
             "value": "Consenti le notifiche per ricevere avvisi di prezzo e portafoglio."
+          }
+        }
+      }
+    },
+    "Another device replaced the data in iCloud. Do you want to use it on this iPhone?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein anderes Gerät hat die Daten in iCloud ersetzt. Möchtest du sie auf diesem iPhone verwenden?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otro dispositivo ha reemplazado los datos en iCloud. ¿Quieres usarlos en este iPhone?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un autre appareil a remplacé les données dans iCloud. Voulez-vous les utiliser sur cet iPhone ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un altro dispositivo ha sostituito i dati su iCloud. Vuoi usarli su questo iPhone?"
           }
         }
       }
@@ -2926,6 +3010,34 @@
         }
       }
     },
+    "If you answer No, this iPhone keeps its data and sends it to your other devices.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn du Nein wählst, behält dieses iPhone seine Daten und sendet sie an deine anderen Geräte."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si respondes No, este iPhone conserva sus datos y los envía a tus otros dispositivos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous répondez Non, cet iPhone garde ses données et les envoie à vos autres appareils."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se rispondi No, questo iPhone tiene i suoi dati e li manda agli altri dispositivi."
+          }
+        }
+      }
+    },
     "Import": {
       "extractionState": "manual",
       "localizations": {
@@ -3398,6 +3510,34 @@
         }
       }
     },
+    "New data from iCloud": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Daten aus iCloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuevos datos de iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelles données depuis iCloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuovi dati da iCloud"
+          }
+        }
+      }
+    },
     "New notification": {
       "extractionState": "manual",
       "localizations": {
@@ -3742,6 +3882,34 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ancora nessun simbolo"
+          }
+        }
+      }
+    },
+    "No, keep mine": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nein, meine behalten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, conservar los míos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non, garder les miennes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, tieni i miei"
           }
         }
       }
@@ -6608,6 +6776,34 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sì"
+          }
+        }
+      }
+    },
+    "Yes, sync": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja, synchronisieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sí, sincronizar"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, synchroniser"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sì, sincronizza"
           }
         }
       }

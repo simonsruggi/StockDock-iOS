@@ -1,3 +1,6 @@
+#if canImport(CloudKit)
+import CloudKit
+#endif
 import Foundation
 import SwiftUI  // for Array.move(fromOffsets:toOffset:) / remove(atOffsets:) — cross-platform
 
@@ -250,6 +253,14 @@ public class StorageService: ObservableObject {
     var dataFileURL: URL { localURL }
     /// iCloud sync is on for this device. Kept in UserDefaults, never synced.
     @Published public internal(set) var cloudSyncOn = false
+    #if canImport(CloudKit)
+    /// Changes from other devices waiting for the user's yes or no.
+    var pendingRemoteSaved: [String: CKRecord] = [:]
+    var pendingRemoteDeleted: Set<String> = []
+    /// Another device replaced the iCloud copy; waiting for the user.
+    var pendingZoneReplace = false
+    #endif
+    @Published public internal(set) var cloudPrompt: CloudPrompt?
     /// recordName → content hash of what CloudKit last knew, for diffing.
     var lastSyncedRecordHashes: [String: String] = [:]
     /// True while applying a remote CloudKit change, so the resulting local save
