@@ -1,0 +1,141 @@
+import Foundation
+
+extension StockService {
+    /// Loads (or refreshes after ~1h) one year of daily closes for the detail
+    /// chart. Real Yahoo history — the portfolio value chart intentionally has no
+    /// backfill, but a single symbol's price history is accurate data.
+    public func ensurePriceHistory(for symbol: String) async {
+        if let at = priceHistoryFetchedAt[symbol],
+           Date().timeIntervalSince(at) < 3600,
+           priceHistory[symbol]?.isEmpty == false { return }
+        // range=2y keeps FULL daily resolution (Yahoo downsamples 1d+max to coarse
+        // data, which starves the 7D/1M ranges). "All" uses the monthly series below.
+        guard let points = await chartPoints(for: symbol, query: "interval=1d&range=2y") else { return }
+        priceHistory[symbol] = points
+        priceHistoryFetchedAt[symbol] = Date()
+    }
+
+    /// Monthly closes over the full available history, for the "All" range. Cached ~6h.
+    public func ensurePriceHistoryMax(for symbol: String) async {
+        if let at = priceHistoryMaxAt[symbol],
+           Date().timeIntervalSince(at) < 21600,
+           priceHistoryMax[symbol]?.isEmpty == false { return }
+        guard let points = await chartPoints(for: symbol, query: "interval=1mo&range=max") else { return }
+        priceHistoryMax[symbol] = points
+        priceHistoryMaxAt[symbol] = Date()
+    }
+
+    /// Loads (or refreshes after ~5min) one trading day of 5-minute closes for
+    /// the "1D" chart range.
+    public func ensureIntraday(for symbol: String) async {
+        if let at = intradayFetchedAt[symbol],
+           Date().timeIntervalSince(at) < 300,
+           intradayHistory[symbol]?.isEmpty == false { return }
+        // Two days, not one: `range=1d` is empty until today's session prints, so
+        // before the open and all weekend the 24H range had nothing to draw.
+        guard let raw = await chartPoints(for: symbol, query: "interval=5m&range=2d") else { return }
+        let points = PriceHistory.lastSession(raw)
+        guard !points.isEmpty else { return }
+        intradayHistory[symbol] = points
+        intradayFetchedAt[symbol] = Date()
+    }
+
+    /// Like `ensureIntraday`, with pre/post-market bars: the last regular session
+    /// plus what traded after it, so before the open the 24H range shows
+    /// yesterday's session followed by this morning's pre-market. Five days so
+    /// a Monday pre-market still reaches back to Friday.
+    ///
+    /// With `allHours` (24/7 prices on) the hours Yahoo has no bars — overnight,
+    /// weekends — are filled with the Hyperliquid perpetual, and the range is
+    /// the last 24 hours like a crypto chart.
+    public func ensureIntradayExtended(for symbol: String, allHours: Bool = false) async {
+        if let at = intradayExtendedAt[symbol],
+           Date().timeIntervalSince(at) < 300,
+           intradayExtendedAllHours[symbol] == allHours,
+           intradayExtended[symbol]?.isEmpty == false { return }
+        guard let raw = await chartPoints(for: symbol, query: "interval=5m&range=5d&includePrePost=true") else { return }
+        var points = PriceHistory.recentSessions(raw)
+        if allHours, let first = raw.first?.date, let coin = HyperliquidSymbols.coin(for: symbol),
+           HyperliquidSymbols.accepts(symbol: symbol, currency: quotes[symbol]?.currency ?? "USD") {
+            let fill = await HyperliquidCandles.closes(coin: coin, from: first, session: session)
+            let merged = PriceHistory.fillingGaps(raw, with: fill)
+            if merged.count > raw.count, let last = merged.last?.date {
+                points = merged.filter { last.timeIntervalSince($0.date) <= 24 * 3600 }
+            }
+        }
+        guard !points.isEmpty else { return }
+        intradayExtended[symbol] = points
+        intradayExtendedAt[symbol] = Date()
+        intradayExtendedAllHours[symbol] = allHours
+    }
+
+    /// Hourly closes over ~7 days for the "7D" range. Cached ~15min.
+    public func ensureIntradayWeek(for symbol: String) async {
+        if let at = intradayWeekAt[symbol],
+           Date().timeIntervalSince(at) < 900,
+           intradayWeek[symbol]?.isEmpty == false { return }
+        guard let points = await chartPoints(for: symbol, query: "interval=60m&range=7d") else { return }
+        intradayWeek[symbol] = points
+        intradayWeekAt[symbol] = Date()
+    }
+
+    /// Batched sparkline history: one Yahoo `spark` request fills 1-month daily
+    /// closes for MANY symbols at once (instead of one request per watchlist row).
+    /// Cached ~10min. Only fills symbols missing recent daily history.
+    public func ensureSparklines(for symbols: [String]) async {
+        if let at = sparkFetchedAt, Date().timeIntervalSince(at) < 600 { return }
+        let missing = symbols.filter { (priceHistory[$0]?.isEmpty ?? true) }
+        guard !missing.isEmpty else { sparkFetchedAt = Date(); return }
+        let joined = missing.joined(separator: ",")
+        let encoded = joined.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? joined
+        guard let url = URL(string: "https://query1.finance.yahoo.com/v8/finance/spark?symbols=\(encoded)&range=1mo&interval=1d") else { return }
+        do {
+            let (data, _) = try await session.data(from: url)
+            for (symbol, points) in Self.sparkPoints(from: data) {
+                if !points.isEmpty, priceHistory[symbol]?.isEmpty ?? true {
+                    priceHistory[symbol] = points
+                    priceHistoryFetchedAt[symbol] = Date()
+                }
+            }
+            sparkFetchedAt = Date()
+        } catch {
+        }
+    }
+
+    /// Per-symbol closes from a `/v8/finance/spark` response. Reads both shapes:
+    /// the old `spark.result` wrapper and the current flat object keyed by symbol.
+    nonisolated static func sparkPoints(from data: Data) -> [String: [PricePoint]] {
+        let decoder = JSONDecoder()
+        var out: [String: [PricePoint]] = [:]
+        if let legacy = try? decoder.decode(YahooSparkResponse.self, from: data) {
+            for entry in legacy.spark.result ?? [] {
+                guard let r = entry.response.first else { continue }
+                out[entry.symbol] = PriceHistory.points(timestamps: r.timestamp ?? [],
+                                                        closes: r.indicators?.quote?.first?.close ?? [])
+            }
+        } else if let flat = try? decoder.decode([String: YahooSparkSeries].self, from: data) {
+            for (symbol, series) in flat {
+                out[symbol] = PriceHistory.points(timestamps: series.timestamp ?? [], closes: series.close ?? [])
+            }
+        }
+        return out
+    }
+
+    /// Closes from the v8 chart endpoint for one symbol, or nil when the
+    /// request fails or returns no usable point. Failures are non-fatal: the
+    /// chart keeps its placeholder until the next attempt.
+    func chartPoints(for symbol: String, query: String) async -> [PricePoint]? {
+        let encoded = symbol.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? symbol
+        guard let url = URL(string: "https://query1.finance.yahoo.com/v8/finance/chart/\(encoded)?\(query)") else { return nil }
+        do {
+            let (data, _) = try await session.data(from: url)
+            let response = try JSONDecoder().decode(YahooChartResponse.self, from: data)
+            guard let result = response.chart.result?.first else { return nil }
+            let points = PriceHistory.points(timestamps: result.timestamp ?? [],
+                                             closes: result.indicators?.quote?.first?.close ?? [])
+            return points.isEmpty ? nil : points
+        } catch {
+            return nil
+        }
+    }
+}

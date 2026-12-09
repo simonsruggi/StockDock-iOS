@@ -40,29 +40,18 @@ app](https://github.com/simonsruggi/StockDock).
   REST v7/v8 for quotes, charts, and backfill. No login, no key.
 - **Client-only**: the app is the only moving part. There is no server, no
   analytics backend, and notifications are delivered locally.
-- The shared quote + portfolio engine lives in a separate package,
-  [**StockDockCore**](https://github.com/simonsruggi/StockDockCore); this repo
-  holds only the SwiftUI app and widget.
+- The quote + portfolio engine is the `StockDockCore` Swift package in this
+  repo; the SwiftUI app and widget sit next to it.
 
 ## Build
 
 Requirements: **Xcode 16+**, **iOS 17+**, iPhone (the app is iPhone-only).
 
-The Xcode project references `StockDockCore` as a **local Swift package** at
-`../StockDockCore`, so clone the two repos **side by side**:
+Everything needed is in this repo:
 
 ```sh
-git clone https://github.com/simonsruggi/StockDockCore
 git clone https://github.com/simonsruggi/StockDock-iOS
 open StockDock-iOS/StockDock.xcodeproj
-```
-
-Resulting layout:
-
-```
-your-folder/
-├── StockDockCore/     # shared engine (Swift package)
-└── StockDock-iOS/     # this repo — open StockDock.xcodeproj
 ```
 
 Then set your own **signing team** and, if you want to run on a device, a unique
@@ -71,6 +60,7 @@ Then set your own **signing team** and, if you want to run on a device, a unique
 
 ## Project layout
 
+- `StockDockCore/` — the engine: Yahoo client, live feed protocol, models, storage.
 - `Sources/` — SwiftUI views, `LiveFeed` (the tick pump), design system, models glue.
 - `Widget/` — the WidgetKit extension.
 - `Shared/` — snapshot type shared between app and widget (App Group).

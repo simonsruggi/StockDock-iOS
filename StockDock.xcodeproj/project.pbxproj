@@ -488,7 +488,7 @@
 /* Begin XCLocalSwiftPackageReference section */
 		73B134051E2FB1A01F3A2FA5 /* XCLocalSwiftPackageReference "StockDockCore" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../StockDockCore;
+			relativePath = StockDockCore;
 		};
 /* End XCLocalSwiftPackageReference section */
 
