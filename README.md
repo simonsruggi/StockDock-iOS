@@ -9,6 +9,9 @@ app](https://github.com/simonsruggi/StockDock).
 
 **[Join the public beta on TestFlight](https://testflight.apple.com/join/VAgGY34F)**: free, no account.
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/simonsruggi)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/simonsruggi)
+
 <p align="center">
   <img src="docs/screenshots/watchlist.png" width="19%" alt="Watchlist">
   <img src="docs/screenshots/portfolios.png" width="19%" alt="Portfolios">
