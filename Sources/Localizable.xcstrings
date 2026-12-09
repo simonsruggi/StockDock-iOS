@@ -1564,6 +1564,34 @@
         }
       }
     },
+    "Choose which copy to keep. The other one is replaced.": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli quale copia tenere: l'altra verrà sostituita."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle, welche Kopie du behalten möchtest. Die andere wird ersetzt."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige qué copia conservar. La otra se reemplazará."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez la copie à conserver. L'autre sera remplacée."
+          }
+        }
+      }
+    },
     "Clear all": {
       "extractionState": "manual",
       "localizations": {
@@ -5487,6 +5515,34 @@
         }
       }
     },
+    "Sign in to iCloud in the iPhone Settings, then try again.": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi a iCloud dalle Impostazioni dell'iPhone, poi riprova."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melde dich in den iPhone-Einstellungen bei iCloud an und versuche es dann erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicia sesión en iCloud en los Ajustes del iPhone y vuelve a intentarlo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connectez-vous à iCloud dans les Réglages de l'iPhone, puis réessayez."
+          }
+        }
+      }
+    },
     "Size: %lld": {
       "extractionState": "manual",
       "localizations": {
@@ -5603,35 +5659,6 @@
         }
       }
     },
-    "Storage": {
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Speicher"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Almacenamiento"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Stockage"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Archiviazione"
-          }
-        }
-      }
-    },
     "Support": {
       "extractionState": "manual",
       "localizations": {
@@ -5744,6 +5771,34 @@
           "stringUnit": {
             "state": "translated",
             "value": "Synchronisieren"
+          }
+        }
+      }
+    },
+    "Sync with iCloud": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizza con iCloud"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit iCloud synchronisieren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar con iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synchroniser avec iCloud"
           }
         }
       }
@@ -6125,6 +6180,62 @@
         }
       }
     },
+    "Use the data in iCloud": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa i dati di iCloud"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daten aus iCloud verwenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar los datos de iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser les données d'iCloud"
+          }
+        }
+      }
+    },
+    "Use the data on this iPhone": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa i dati di questo iPhone"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daten dieses iPhones verwenden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar los datos de este iPhone"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser les données de cet iPhone"
+          }
+        }
+      }
+    },
     "Valid webhook URL": {
       "extractionState": "manual",
       "localizations": {
@@ -6328,6 +6439,34 @@
         }
       }
     },
+    "Watchlist, portfolios and settings stay in sync with StockDock on your Mac through your iCloud.": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watchlist, portafogli e impostazioni restano uguali a quelli di StockDock sul tuo Mac, tramite il tuo iCloud."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watchlist, Portfolios und Einstellungen bleiben über dein iCloud mit StockDock auf deinem Mac synchron."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La lista de seguimiento, las carteras y los ajustes se mantienen sincronizados con StockDock en tu Mac a través de tu iCloud."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La liste de suivi, les portefeuilles et les réglages restent synchronisés avec StockDock sur votre Mac via votre iCloud."
+          }
+        }
+      }
+    },
     "Webhook URL": {
       "extractionState": "manual",
       "localizations": {
@@ -6473,31 +6612,30 @@
         }
       }
     },
-    "Your data never leaves this iPhone — there is no account and no server. Use Backup below to move it to another device.": {
-      "extractionState": "manual",
+    "Your data stays on this iPhone. Turn this on to keep it in sync with StockDock on your Mac.": {
       "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tuoi dati restano su questo iPhone. Attivala per tenerli sincronizzati con StockDock sul tuo Mac."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deine Daten verlassen dieses iPhone nie — kein Konto, kein Server. Nutze unten Backup, um sie auf ein anderes Gerät zu übertragen."
+            "value": "Deine Daten bleiben auf diesem iPhone. Schalte dies ein, um sie mit StockDock auf deinem Mac synchron zu halten."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tus datos nunca salen de este iPhone: no hay cuenta ni servidor. Usa Copia de seguridad abajo para llevarlos a otro dispositivo."
+            "value": "Tus datos se quedan en este iPhone. Actívalo para mantenerlos sincronizados con StockDock en tu Mac."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vos données ne quittent jamais cet iPhone : ni compte, ni serveur. Utilisez Sauvegarde ci-dessous pour les transférer sur un autre appareil."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "I tuoi dati non lasciano mai questo iPhone: non c'è nessun account né alcun server. Usa Backup qui sotto per spostarli su un altro dispositivo."
+            "value": "Vos données restent sur cet iPhone. Activez cette option pour les synchroniser avec StockDock sur votre Mac."
           }
         }
       }
@@ -6614,6 +6752,62 @@
           "stringUnit": {
             "state": "translated",
             "value": "in calo del %@ percento"
+          }
+        }
+      }
+    },
+    "iCloud": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        }
+      }
+    },
+    "iCloud already has StockDock data": {
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su iCloud ci sono già dati di StockDock"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In iCloud sind bereits StockDock-Daten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ya tiene datos de StockDock"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud contient déjà des données StockDock"
           }
         }
       }
