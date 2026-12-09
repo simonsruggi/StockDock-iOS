@@ -7,7 +7,7 @@ Finance from the device while the app is open; everything you track stays local.
 This is the iOS companion to the [StockDock macOS menu-bar
 app](https://github.com/simonsruggi/StockDock).
 
-**[Join the public beta on TestFlight](https://testflight.apple.com/join/VAgGY34F)**: free, no account.
+**[Join the public beta on TestFlight](https://stockdockapp.com/beta)**: free, no account.
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/simonsruggi)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/simonsruggi)
