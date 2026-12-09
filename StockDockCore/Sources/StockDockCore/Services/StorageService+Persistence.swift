@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(UIKit)
+import UIKit
+#endif
 
 extension StorageService {
     // MARK: - iCloud sync
@@ -18,9 +21,15 @@ extension StorageService {
         let service = CloudKitSyncService(containerID: containerID, store: self, stateDirectory: dir)
         cloudKit = service
         cloudSyncOn = true
+        // CKSyncEngine fetches on its own only when a push says the database
+        // changed; silent pushes need no permission prompt.
+        #if canImport(UIKit)
+        UIApplication.shared.registerForRemoteNotifications()
+        #endif
         service.start()
         // Push whatever we already have locally (first run / re-enable). Remote
         // changes flow back in via applyRemote and merge per record.
+        loadSyncedSignatures()
         pushCloudDiff()
     }
 
