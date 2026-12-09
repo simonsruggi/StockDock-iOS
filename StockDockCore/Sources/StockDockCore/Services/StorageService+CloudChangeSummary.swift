@@ -14,6 +14,7 @@ public struct CloudChangeSummary: Equatable {
     public var removedHoldings: [String] = []
     public var changedHoldings: [String] = []
     public var settingsChanged = false
+    public var settings: [CloudSettingChange] = []
 
     public var isEmpty: Bool { lines { $0 }.isEmpty }
 
@@ -32,7 +33,12 @@ public struct CloudChangeSummary: Equatable {
         add("New positions: %@", addedHoldings)
         add("Removed positions: %@", removedHoldings)
         add("Changed positions: %@", changedHoldings)
-        if settingsChanged { out.append(t("Settings changed")) }
+        if !settings.isEmpty {
+            let items = settings.map { "\(t($0.label)): \(t($0.from)) → \(t($0.to))" }
+            out.append(String(format: t("Settings changed: %@"), items.joined(separator: "; ")))
+        } else if settingsChanged {
+            out.append(t("Settings changed"))
+        }
         return out
     }
 
@@ -69,6 +75,7 @@ extension StorageService {
                 if localHolding(name) != nil { s.changedHoldings.append(label) } else { s.addedHoldings.append(label) }
             case RT.settings:
                 s.settingsChanged = true
+                s.settings = settingChanges(record)
             default: break
             }
         }
@@ -122,6 +129,7 @@ extension StorageService {
 
         if let settings = records.first(where: { $0.recordType == RT.settings }) {
             s.settingsChanged = settingsDiffer(settings)
+            s.settings = settingChanges(settings)
         }
         return s
     }

@@ -576,6 +576,17 @@
         }
       }
     },
+    "Absolute change value": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valore di variazione assoluto"
+          }
+        }
+      }
+    },
     "Active alerts": {
       "extractionState": "manual",
       "localizations": {
@@ -1191,6 +1202,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Un altro dispositivo ha sostituito i dati su iCloud. Vuoi usarli su questo iPhone?"
+          }
+        }
+      }
+    },
+    "Another one": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "un altro"
           }
         }
       }
@@ -2223,6 +2245,17 @@
         }
       }
     },
+    "Dark": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "scuro"
+          }
+        }
+      }
+    },
     "Data file recovered": {
       "extractionState": "manual",
       "localizations": {
@@ -2393,6 +2426,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dettagli"
+          }
+        }
+      }
+    },
+    "Discord alerts": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvisi Discord"
+          }
+        }
+      }
+    },
+    "Discord webhook": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook Discord"
           }
         }
       }
@@ -2712,6 +2767,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esporta solo i portafogli"
+          }
+        }
+      }
+    },
+    "Extended hours (Pre/Post)": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orario esteso (Pre/Post)"
           }
         }
       }
@@ -3364,6 +3430,17 @@
         }
       }
     },
+    "Light": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chiaro"
+          }
+        }
+      }
+    },
     "Loss color": {
       "extractionState": "manual",
       "localizations": {
@@ -3964,6 +4041,17 @@
         }
       }
     },
+    "None": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nessuno"
+          }
+        }
+      }
+    },
     "Not a recognized Discord/Slack webhook URL": {
       "extractionState": "manual",
       "localizations": {
@@ -4105,6 +4193,28 @@
           "stringUnit": {
             "state": "translated",
             "value": "OK"
+          }
+        }
+      }
+    },
+    "Off": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spento"
+          }
+        }
+      }
+    },
+    "On": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "attivo"
           }
         }
       }
@@ -4337,6 +4447,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Decimali percentuale: %lld"
+          }
+        }
+      }
+    },
+    "Percentage decimals": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decimali percentuali"
           }
         }
       }
@@ -5574,6 +5695,17 @@
         }
       }
     },
+    "Set": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "impostato"
+          }
+        }
+      }
+    },
     "Set purchase date": {
       "extractionState": "manual",
       "localizations": {
@@ -5639,6 +5771,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impostazioni cambiate"
+          }
+        }
+      }
+    },
+    "Settings changed: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni cambiate: %@"
           }
         }
       }
@@ -6072,6 +6215,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Synchroniser avec iCloud"
+          }
+        }
+      }
+    },
+    "System": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "come il sistema"
           }
         }
       }
@@ -6708,6 +6862,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Watchlist"
+          }
+        }
+      }
+    },
+    "Watchlist order": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordine della watchlist"
           }
         }
       }
