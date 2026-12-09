@@ -7,6 +7,16 @@ Finance from the device while the app is open; everything you track stays local.
 This is the iOS companion to the [StockDock macOS menu-bar
 app](https://github.com/simonsruggi/StockDock).
 
+**[Join the public beta on TestFlight](https://testflight.apple.com/join/VAgGY34F)**: free, no account.
+
+<p align="center">
+  <img src="docs/screenshots/watchlist.png" width="19%" alt="Watchlist">
+  <img src="docs/screenshots/portfolios.png" width="19%" alt="Portfolios">
+  <img src="docs/screenshots/symbol.png" width="19%" alt="Symbol detail">
+  <img src="docs/screenshots/news.png" width="19%" alt="News">
+  <img src="docs/screenshots/icloud.png" width="19%" alt="iCloud sync">
+</p>
+
 ## Features
 
 - **Watchlist** — live prices over Yahoo's WebSocket stream, day / 52-week
@@ -32,6 +42,12 @@ app](https://github.com/simonsruggi/StockDock).
   portfolios, alerts, notification rules, settings, history) as one JSON file,
   and imports it back on another device. A portfolios-only export is kept for
   sharing a single portfolio; Import tells the two apart on its own.
+- **iCloud sync with the Mac** — optional and off by default. Turn it on in
+  Settings → iCloud here and in Settings → About on the Mac (1.14.1 or later):
+  watchlist, portfolios and settings stay the same on both. When changes
+  arrive from another device, StockDock asks before applying them; say no
+  and this device keeps its data and sends it to the others.
+- **News** — headlines for the symbols you follow.
 - **Localized** — English, Italian, Spanish, French and German.
 
 ## How it works
@@ -40,6 +56,11 @@ app](https://github.com/simonsruggi/StockDock).
   REST v7/v8 for quotes, charts, and backfill. No login, no key.
 - **Client-only**: the app is the only moving part. There is no server, no
   analytics backend, and notifications are delivered locally.
+- **Sync**: CloudKit in your own private iCloud database (container
+  `iCloud.com.stockdock.app`, zone `StockDock`), one record per portfolio,
+  holding, watchlist symbol and settings, so edits on different devices merge.
+  It goes through Apple only, never through a server of ours. The schema is in
+  `cloudkit/schema.ckdb`. Price alerts stay on each device.
 - The quote + portfolio engine is the `StockDockCore` Swift package in this
   repo; the SwiftUI app and widget sit next to it.
 
@@ -67,16 +88,18 @@ Then set your own **signing team** and, if you want to run on a device, a unique
 
 ## Notes
 
-- There is **no iCloud sync** in this build: no CloudKit entitlement, and
-  `StorageService.iCloudContainerIdentifier` is left nil. Settings says so, and
-  moving between devices is done with the backup file above. (Record-level
-  CloudKit code exists in the core, unused, for a future release.)
 - If the saved document ever fails to decode, it is copied aside as
   `data-corrupt-<timestamp>.json` and the app tells you — it is never silently
   overwritten.
 - Prices come from an unofficial Yahoo Finance endpoint and are provided as-is,
   with no guarantee of accuracy or availability. This app is for personal use
   and is **not** financial advice.
+
+## Disclaimer
+
+StockDock is an independent project, not affiliated with, endorsed by or
+sponsored by Yahoo, Hyperliquid, trade.xyz or Apple. Names and trademarks
+belong to their owners and are used only to describe where data comes from.
 
 ## License
 
