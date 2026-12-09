@@ -15,6 +15,7 @@ struct SettingsView: View {
     @State private var importResultMessage: String?
     @State private var showImportResult = false
     @State private var showResetConfirm = false
+    @State private var showSponsorChoice = false
     /// Backup bytes waiting for the user to confirm the (destructive) restore.
     @State private var pendingBackup: Data?
     @State private var showRestoreConfirm = false
@@ -302,10 +303,13 @@ struct SettingsView: View {
                     .font(.appFootnote)
                     .foregroundStyle(SD.secondaryText)
             }
-            Button("Become a Sponsor") {
-                openURL(URL(string: "https://github.com/sponsors/simonsruggi")!)
-            }
-            .foregroundStyle(Color.pink)
+            Button("Become a Sponsor") { showSponsorChoice = true }
+                .foregroundStyle(Color.pink)
+                .confirmationDialog("Become a Sponsor", isPresented: $showSponsorChoice, titleVisibility: .visible) {
+                    Button("GitHub Sponsors") { openURL(URL(string: "https://github.com/sponsors/simonsruggi")!) }
+                    Button("Buy Me a Coffee") { openURL(URL(string: "https://buymeacoffee.com/simonsruggi")!) }
+                    Button("Cancel", role: .cancel) {}
+                }
             Button("Rate the App") {
                 // Settings review touchpoint: direct write-a-review link (the
                 // native requestReview prompt lives only in the contextual gate).

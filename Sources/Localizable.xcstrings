@@ -1503,6 +1503,9 @@
         }
       }
     },
+    "Buy Me a Coffee": {
+      "shouldTranslate": false
+    },
     "Can't reach Yahoo Finance": {
       "extractionState": "manual",
       "localizations": {
@@ -2922,6 +2925,9 @@
           }
         }
       }
+    },
+    "GitHub Sponsors": {
+      "shouldTranslate": false
     },
     "Hide balances": {
       "extractionState": "manual",
