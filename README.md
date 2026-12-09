@@ -37,8 +37,9 @@ app](https://github.com/simonsruggi/StockDock).
   notifications. Evaluated live while the app is open, and again on the
   system's background-refresh wake-ups (`BGAppRefreshTask`), so an alert
   doesn't have to wait for you to open the app. No push server.
-- **Home widget** — small / medium WidgetKit widget with a snapshot of your
-  watchlist.
+- **Home Screen widgets** — two of them, small or medium: **Watchlist** (your
+  top symbols with price and day change) and **Portfolio** (total value and
+  today's change, hidden when you hide balances).
 - **Hide balances** — the eye button in the value card hides the total value
   (and the chart's value axis) in the app and in the portfolio widget.
 - **Backup** — Settings → Backup exports the whole document (watchlist,
