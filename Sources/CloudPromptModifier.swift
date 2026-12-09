@@ -28,6 +28,8 @@ struct CloudPromptModifier: ViewModifier {
         case .replaced:
             question = String(localized: "Another device replaced the data in iCloud. Do you want to use it on this iPhone?")
         }
-        return question + "\n\n" + String(localized: "If you answer No, this iPhone keeps its data and sends it to your other devices.")
+        let changes = storage.cloudChangeSummary().lines { Bundle.main.localizedString(forKey: $0, value: $0, table: nil) }
+        let details = changes.isEmpty ? "" : "\n\n" + changes.joined(separator: "\n")
+        return question + details + "\n\n" + String(localized: "If you answer No, this iPhone keeps its data and sends it to your other devices.")
     }
 }

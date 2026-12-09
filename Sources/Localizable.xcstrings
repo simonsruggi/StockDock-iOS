@@ -982,6 +982,17 @@
         }
       }
     },
+    "Added to watchlist: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiunti alla watchlist: %@"
+          }
+        }
+      }
+    },
     "Advanced": {
       "extractionState": "manual",
       "localizations": {
@@ -1589,6 +1600,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Liquidità"
+          }
+        }
+      }
+    },
+    "Changed positions: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizioni modificate: %@"
           }
         }
       }
@@ -3602,6 +3624,28 @@
         }
       }
     },
+    "New portfolios: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portafogli nuovi: %@"
+          }
+        }
+      }
+    },
+    "New positions: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizioni nuove: %@"
+          }
+        }
+      }
+    },
     "News": {
       "extractionState": "manual",
       "localizations": {
@@ -5080,6 +5124,39 @@
         }
       }
     },
+    "Removed from watchlist: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tolti dalla watchlist: %@"
+          }
+        }
+      }
+    },
+    "Removed portfolios: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portafogli tolti: %@"
+          }
+        }
+      }
+    },
+    "Removed positions: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizioni tolte: %@"
+          }
+        }
+      }
+    },
     "Rename": {
       "extractionState": "manual",
       "localizations": {
@@ -5134,6 +5211,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rinomina portafoglio"
+          }
+        }
+      }
+    },
+    "Renamed portfolios: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portafogli rinominati: %@"
           }
         }
       }
@@ -5540,6 +5628,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impostazioni"
+          }
+        }
+      }
+    },
+    "Settings changed": {
+      "extractionState": "manual",
+      "localizations": {
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni cambiate"
           }
         }
       }

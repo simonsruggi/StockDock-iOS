@@ -259,6 +259,8 @@ public class StorageService: ObservableObject {
     var pendingRemoteDeleted: Set<String> = []
     /// Another device replaced the iCloud copy; waiting for the user.
     var pendingZoneReplace = false
+    /// The iCloud copy against this device, read when the copy was replaced.
+    var pendingReplaceSummary: CloudChangeSummary?
     #endif
     @Published public internal(set) var cloudPrompt: CloudPrompt?
     /// recordName → content hash of what CloudKit last knew, for diffing.
