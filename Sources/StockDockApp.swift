@@ -9,9 +9,9 @@ struct StockDockApp: App {
     @UIApplicationDelegateAdaptor(NotificationPresenter.self) private var notificationPresenter
 
     init() {
-        // Local-only build: no iCloud/CloudKit sync. Cross-device sync is manual
-        // via Settings → Export / Import. (Leaving iCloudContainerIdentifier nil
-        // keeps StorageService fully local; the CloudKit code stays dormant.)
+        // Shared with StockDock for Mac. Sync itself stays off until the user
+        // turns it on in Settings.
+        StorageService.iCloudContainerIdentifier = "iCloud.com.stockdock.app"
         Self.configureAppearance()
         MilestoneThresholdRepair.runOnce()
     }
@@ -60,6 +60,7 @@ struct StockDockApp: App {
             switch phase {
             case .active:
                 LiveFeed.shared.start()
+                Task { await StorageService.shared.fetchCloudChanges() }
             case .background:
                 // iOS will kill the socket anyway; close it cleanly and flush.
                 LiveFeed.shared.stop()

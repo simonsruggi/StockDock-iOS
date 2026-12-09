@@ -227,22 +227,12 @@ struct SettingsView: View {
         .listRowBackground(SD.card)
     }
 
-    /// This section used to claim `Sync: iCloud` with a footer promising that
-    /// "watchlist, portfolios and settings sync across your devices". They
-    /// don't: the app deliberately leaves `StorageService.iCloudContainerIdentifier`
-    /// nil and ships no CloudKit entitlement, so everything is local. Saying so
-    /// plainly — and pointing at the backup that *does* work — beats a setting
-    /// that lies.
     @ViewBuilder private var syncSection: some View {
+        ICloudSyncSection()
         Section {
-            LabeledContent("Storage", value: String(localized: "On this device"))
             LabeledContent("Version", value: appVersion)
         } header: {
             Text("About").sectionLabelStyle()
-        } footer: {
-            Text("Your data never leaves this iPhone — there is no account and no server. Use Backup below to move it to another device.")
-                .font(.appFootnote)
-                .foregroundStyle(SD.secondaryText)
         }
         .listRowBackground(SD.card)
     }

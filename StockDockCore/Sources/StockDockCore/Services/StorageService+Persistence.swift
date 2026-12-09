@@ -8,10 +8,16 @@ extension StorageService {
     /// merges per-entity changes across the user's devices. No-op (local only)
     /// when not configured or the user isn't signed into iCloud.
     func activateCloudIfConfigured() {
-        guard let containerID = Self.iCloudContainerIdentifier else { return }
+        guard let containerID = Self.iCloudContainerIdentifier,
+              UserDefaults.standard.bool(forKey: Self.cloudSyncDefaultsKey) else { return }
+        startCloudKit(containerID: containerID)
+    }
+
+    func startCloudKit(containerID: String) {
         let dir = localURL.deletingLastPathComponent()
         let service = CloudKitSyncService(containerID: containerID, store: self, stateDirectory: dir)
         cloudKit = service
+        cloudSyncOn = true
         service.start()
         // Push whatever we already have locally (first run / re-enable). Remote
         // changes flow back in via applyRemote and merge per record.

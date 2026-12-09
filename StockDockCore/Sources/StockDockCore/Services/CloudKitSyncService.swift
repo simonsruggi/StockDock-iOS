@@ -15,6 +15,9 @@ protocol CloudKitSyncStore: AnyObject {
     func record(for id: CKRecord.ID, zoneID: CKRecordZone.ID, base: CKRecord?) -> CKRecord?
     /// Apply fetched remote changes to the model + save locally.
     func applyRemote(saved: [CKRecord], deleted: [CKRecord.ID])
+    /// Another device deleted the zone to replace iCloud with its own data:
+    /// drop the synced data here and fetch the new copy from scratch.
+    func cloudZoneWasReset()
 }
 
 /// Record-level iCloud sync via CKSyncEngine on the user's PRIVATE database.
@@ -84,6 +87,73 @@ final class CloudKitSyncService {
         enqueue(save: store.allRecordIDs(), delete: [])
     }
 
+    /// Stop syncing. The engine has no explicit stop: releasing it ends it.
+    func stop() {
+        retired = true
+        engine = nil
+    }
+
+    /// Once stopped, late events from the old engine must not write state
+    /// files that a new service now owns.
+    private var retired = false
+
+    /// Forget everything this device knew about the cloud copy, so the next
+    /// start fetches the zone from the beginning.
+    func resetLocalState() {
+        retired = true
+        engine = nil
+        systemFields.removeAll()
+        try? FileManager.default.removeItem(at: stateURL)
+        try? FileManager.default.removeItem(at: systemFieldsURL)
+    }
+
+    /// Fetch remote changes now. Without push notifications this is how a
+    /// device that stays open (the Mac menu bar app) sees edits from others.
+    func fetchNow() async {
+        guard let engine else { return }
+        try? await engine.fetchChanges()
+    }
+
+    /// Set right after this device deleted the zone on purpose, so its own
+    /// deletion coming back from the server is not taken for another device's.
+    var ignoreZoneDeletionUntil: Date?
+
+    // MARK: - One-off checks before enabling
+
+    static func accountAvailable(containerID: String) async -> Bool {
+        (try? await CKContainer(identifier: containerID).accountStatus()) == .available
+    }
+
+    /// True if the user's iCloud already holds a watchlist or portfolios.
+    /// A lone Settings record doesn't count: there is nothing to lose.
+    static func cloudHasRecords(containerID: String) async throws -> Bool {
+        let db = CKContainer(identifier: containerID).privateCloudDatabase
+        let zoneID = CKRecordZone.ID(zoneName: zoneName, ownerName: CKCurrentUserDefaultName)
+        do {
+            var token: CKServerChangeToken?
+            repeat {
+                let result = try await db.recordZoneChanges(inZoneWith: zoneID, since: token, desiredKeys: [], resultsLimit: 200)
+                for case .success(let mod) in result.modificationResultsByID.values
+                    where mod.record.recordType != "Settings" { return true }
+                guard result.moreComing else { return false }
+                token = result.changeToken
+            } while true
+        } catch let error as CKError where error.code == .zoneNotFound || error.code == .userDeletedZone {
+            return false
+        }
+    }
+
+    /// Delete the whole StockDock zone, replacing the cloud copy with this device's.
+    static func deleteZone(containerID: String) async throws {
+        let db = CKContainer(identifier: containerID).privateCloudDatabase
+        let zoneID = CKRecordZone.ID(zoneName: zoneName, ownerName: CKCurrentUserDefaultName)
+        do {
+            _ = try await db.modifyRecordZones(saving: [], deleting: [zoneID])
+        } catch let error as CKError where error.code == .zoneNotFound || error.code == .userDeletedZone {
+            return
+        }
+    }
+
     // MARK: - State persistence
 
     private func loadState() -> CKSyncEngine.State.Serialization? {
@@ -92,6 +162,7 @@ final class CloudKitSyncService {
     }
 
     private func persist(_ state: CKSyncEngine.State.Serialization) {
+        guard !retired else { return }
         if let data = try? JSONEncoder().encode(state) {
             try? data.write(to: stateURL, options: .atomic)
             Self.excludeFromBackup(stateURL)
@@ -119,6 +190,7 @@ final class CloudKitSyncService {
     }
 
     private func persistSystemFields() {
+        guard !retired else { return }
         let raw = systemFields.reduce(into: [String: Data]()) { acc, kv in
             acc[kv.key.recordName] = kv.value
         }
@@ -156,6 +228,7 @@ final class CloudKitSyncService {
 extension CloudKitSyncService: CKSyncEngineDelegate {
 
     func handleEvent(_ event: CKSyncEngine.Event, syncEngine: CKSyncEngine) async {
+        guard !retired else { return }
         switch event {
         case .stateUpdate(let e):
             persist(e.stateSerialization)
@@ -193,7 +266,13 @@ extension CloudKitSyncService: CKSyncEngineDelegate {
                 }
             }
 
-        case .fetchedDatabaseChanges, .sentDatabaseChanges, .willFetchChanges,
+        case .fetchedDatabaseChanges(let e):
+            let ownDeletion = (ignoreZoneDeletionUntil ?? .distantPast) > Date()
+            if !ownDeletion, e.deletions.contains(where: { $0.zoneID == zoneID }) {
+                store?.cloudZoneWasReset()
+            }
+
+        case .sentDatabaseChanges, .willFetchChanges,
              .didFetchChanges, .willSendChanges, .didSendChanges, .willFetchRecordZoneChanges,
              .didFetchRecordZoneChanges:
             break

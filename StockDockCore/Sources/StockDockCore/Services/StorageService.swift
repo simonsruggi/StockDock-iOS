@@ -247,6 +247,8 @@ public class StorageService: ObservableObject {
 
     // MARK: CloudKit (record-level sync)
     var cloudKit: CloudKitSyncService?
+    /// iCloud sync is on for this device. Kept in UserDefaults, never synced.
+    @Published public internal(set) var cloudSyncOn = false
     /// recordName → content hash of what CloudKit last knew, for diffing.
     var lastSyncedRecordHashes: [String: Int] = [:]
     /// True while applying a remote CloudKit change, so the resulting local save
