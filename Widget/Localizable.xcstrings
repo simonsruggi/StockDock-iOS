@@ -30,6 +30,18 @@
             "state": "translated",
             "value": "24h"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24h"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "24小时"
+          }
         }
       }
     },
@@ -58,6 +70,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri StockDock per caricare le quotazioni"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra o StockDock para carregar as cotações"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 StockDock 加载行情"
           }
         }
       }
@@ -88,6 +112,18 @@
             "state": "translated",
             "value": "Apri StockDock per caricare il portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra o StockDock para carregar a carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 StockDock 加载投资组合"
+          }
         }
       }
     },
@@ -116,6 +152,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Portafoglio"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "投资组合"
           }
         }
       }
@@ -146,6 +194,18 @@
             "state": "translated",
             "value": "Totale"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总计"
+          }
         }
       }
     },
@@ -174,6 +234,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Watchlist"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de Observação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自选股"
           }
         }
       }
@@ -204,6 +276,18 @@
             "state": "translated",
             "value": "I tuoi simboli principali in un colpo d'occhio."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os seus símbolos principais num relance."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一眼看清你的重点代码。"
+          }
         }
       }
     },
@@ -232,6 +316,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il valore totale e la variazione di oggi."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor total e a variação de hoje."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总市值和今日涨跌。"
           }
         }
       }

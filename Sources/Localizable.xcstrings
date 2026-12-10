@@ -36,6 +36,18 @@
             "state": "translated",
             "value": "%@, %@, prezzo medio di carico %@, ora %@, pagato %@"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@, preço médio de compra %@, agora %@, pago %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@，%@，平均买入价 %@，现价 %@，买入 %@"
+          }
         }
       }
     },
@@ -64,6 +76,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@, caricamento prezzo"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, a carregar preço"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@，正在加载价格"
           }
         }
       }
@@ -97,6 +121,18 @@
             "state": "translated",
             "value": "%@× — doppio tocco per adattare"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@× — toque duas vezes para ajustar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@× — 轻点两下以适合"
+          }
         }
       }
     },
@@ -128,6 +164,18 @@
             "state": "translated",
             "value": "Sono arrivate %lld modifiche fatte su un altro dispositivo. Vuoi sincronizzarle?"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chegaram %lld alterações feitas noutro dispositivo. Quer sincronizá-las?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到了在另一台设备上所做的 %lld 项更改。要同步吗？"
+          }
         }
       }
     },
@@ -156,6 +204,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld punti da %@ a %@. %@ %@%%. Minimo %@, massimo %@."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pontos de %@ a %@. %@ %@%%. Mínimo %@, máximo %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 个数据点，从 %@ 到 %@。%@ %@%%。最低 %@，最高 %@。"
           }
         }
       }
@@ -252,13 +312,43 @@
               }
             }
           }
+        },
+        "pt": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld posição"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld posições"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld 个持仓"
+                }
+              }
+            }
+          }
         }
       }
     },
     "1M": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "1M"
@@ -276,10 +366,22 @@
             "value": "1M"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
             "value": "1M"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1M"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1月"
           }
         }
       }
@@ -287,10 +389,10 @@
     "1Y": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "1A"
+            "value": "1J"
           }
         },
         "es": {
@@ -305,10 +407,22 @@
             "value": "1A"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "1J"
+            "value": "1A"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1A"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1年"
           }
         }
       }
@@ -316,7 +430,7 @@
     "3M": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "3M"
@@ -334,10 +448,22 @@
             "value": "3M"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
             "value": "3M"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3M"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3月"
           }
         }
       }
@@ -368,6 +494,18 @@
             "state": "translated",
             "value": "Intervallo 52 settimane"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variação de 52 semanas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52 周区间"
+          }
         }
       }
     },
@@ -396,6 +534,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Barra intervallo 52 settimane"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barra de variação de 52 semanas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52 周区间条"
           }
         }
       }
@@ -426,6 +576,18 @@
             "state": "translated",
             "value": "52 sett."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52 sem."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52周"
+          }
         }
       }
     },
@@ -454,6 +616,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intervallo 52 sett."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo 52 sem."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "52周区间"
           }
         }
       }
@@ -487,6 +661,18 @@
             "state": "translated",
             "value": "Un backup contiene watchlist, portafogli, avvisi e impostazioni: tutto quello che serve per passare a un nuovo iPhone. L'importazione riconosce da sola il tipo di file scelto."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma cópia de segurança guarda a lista de observação, as carteiras, os alertas e as definições: tudo o que precisa para passar para um iPhone novo. A importação reconhece sozinha o tipo de ficheiro escolhido."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "备份包含自选股、投资组合、提醒和设置，换新 iPhone 所需的一切都在里面。导入时会自动识别所选文件的类型。"
+          }
         }
       }
     },
@@ -514,6 +700,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "È arrivata una modifica fatta su un altro dispositivo. Vuoi sincronizzarla?"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chegou uma alteração feita em outro dispositivo. Quer sincronizá-la?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收到一项在其他设备上所做的更改。要同步吗？"
           }
         }
       }
@@ -544,6 +742,18 @@
             "state": "translated",
             "value": "Info"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sobre"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于"
+          }
         }
       }
     },
@@ -573,16 +783,58 @@
             "state": "translated",
             "value": "Variazione assoluta"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variação absoluta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绝对涨跌"
+          }
         }
       }
     },
     "Absolute change value": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Absoluter Änderungswert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor de cambio absoluto"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variation en valeur absolue"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Valore di variazione assoluto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor da variação absoluta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绝对涨跌额"
           }
         }
       }
@@ -613,6 +865,18 @@
             "state": "translated",
             "value": "Avvisi attivi"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas ativos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生效中的提醒"
+          }
         }
       }
     },
@@ -641,6 +905,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notifiche attive"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações ativas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生效中的通知"
           }
         }
       }
@@ -671,6 +947,18 @@
             "state": "translated",
             "value": "Aggiungi"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加"
+          }
         }
       }
     },
@@ -699,6 +987,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加 %@"
           }
         }
       }
@@ -729,6 +1029,18 @@
             "state": "translated",
             "value": "Aggiungi avviso"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar alerta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加提醒"
+          }
         }
       }
     },
@@ -757,6 +1069,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi notifica"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar notificação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加通知"
           }
         }
       }
@@ -787,6 +1111,18 @@
             "state": "translated",
             "value": "Aggiungi notifica portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar notificação da carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加投资组合通知"
+          }
         }
       }
     },
@@ -815,6 +1151,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi posizione"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar posição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加持仓"
           }
         }
       }
@@ -845,6 +1193,18 @@
             "state": "translated",
             "value": "Aggiungi avviso di prezzo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar alerta de preço"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加价格提醒"
+          }
         }
       }
     },
@@ -873,6 +1233,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi prima titoli alla watchlist o a un portafoglio."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione primeiro títulos à lista de observação ou a uma carteira."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先将股票添加到自选股或投资组合。"
           }
         }
       }
@@ -903,6 +1275,18 @@
             "state": "translated",
             "value": "Aggiungi titoli alla watchlist per vedere qui le notizie correlate."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione títulos à lista de observação para ver aqui as notícias relacionadas."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将股票添加到自选股，即可在此查看相关新闻。"
+          }
         }
       }
     },
@@ -931,6 +1315,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aggiungi azioni, ETF, cripto o indici per seguirli in tempo reale."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicione ações, ETF, cripto ou índices para os acompanhar em tempo real."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加股票、ETF、加密货币或指数，实时跟踪行情。"
           }
         }
       }
@@ -961,6 +1357,18 @@
             "state": "translated",
             "value": "Aggiungi simbolo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar símbolo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加代码"
+          }
         }
       }
     },
@@ -990,16 +1398,58 @@
             "state": "translated",
             "value": "Aggiungi al portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar à Carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到投资组合"
+          }
         }
       }
     },
     "Added to watchlist: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zur Watchlist hinzugefügt: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añadidos a la lista de seguimiento: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutés à la liste de suivi : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Aggiunti alla watchlist: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionados à lista de observação: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已添加到自选股：%@"
           }
         }
       }
@@ -1030,6 +1480,18 @@
             "state": "translated",
             "value": "Avanzate"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avançado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高级"
+          }
         }
       }
     },
@@ -1058,6 +1520,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Avvisi"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒"
           }
         }
       }
@@ -1088,16 +1562,28 @@
             "state": "translated",
             "value": "Avvisi e notifiche"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas e notificações"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒与通知"
+          }
         }
       }
     },
     "All": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tutto"
+            "value": "Alles"
           }
         },
         "es": {
@@ -1112,10 +1598,22 @@
             "value": "Tout"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alles"
+            "value": "Tutto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tudo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
           }
         }
       }
@@ -1146,6 +1644,18 @@
             "state": "translated",
             "value": "Tutti i portafogli"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as carteiras"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有投资组合"
+          }
         }
       }
     },
@@ -1175,6 +1685,18 @@
             "state": "translated",
             "value": "Consenti le notifiche per ricevere avvisi di prezzo e portafoglio."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permita as notificações para receber alertas de preço e da carteira."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许通知以接收价格和投资组合提醒。"
+          }
         }
       }
     },
@@ -1203,16 +1725,58 @@
             "state": "translated",
             "value": "Un altro dispositivo ha sostituito i dati su iCloud. Vuoi usarli su questo iPhone?"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro dispositivo substituiu os dados no iCloud. Quer usá-los neste iPhone?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "另一台设备替换了 iCloud 中的数据。要在这台 iPhone 上使用吗？"
+          }
         }
       }
     },
     "Another one": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ein anderer"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "otro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "un autre"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "un altro"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "outro"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "另一个"
           }
         }
       }
@@ -1243,6 +1807,18 @@
             "state": "translated",
             "value": "Aspetto"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparência"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外观"
+          }
         }
       }
     },
@@ -1271,6 +1847,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Auto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动"
           }
         }
       }
@@ -1301,6 +1889,18 @@
             "state": "translated",
             "value": "Prezzo medio di carico"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço médio de compra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均买入价"
+          }
         }
       }
     },
@@ -1329,6 +1929,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Prezzo medio"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço médio"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "均价"
           }
         }
       }
@@ -1359,6 +1971,18 @@
             "state": "translated",
             "value": "Il prezzo medio deve essere un numero."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O preço médio tem de ser um número."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "均价必须是数字。"
+          }
         }
       }
     },
@@ -1387,6 +2011,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il prezzo medio deve essere maggiore di zero."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O preço médio tem de ser maior que zero."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "均价必须大于零。"
           }
         }
       }
@@ -1417,6 +2053,18 @@
             "state": "translated",
             "value": "Prezzo medio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço médio"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均价格"
+          }
         }
       }
     },
@@ -1442,6 +2090,18 @@
           }
         },
         "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A–Z"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A–Z"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "A–Z"
@@ -1475,6 +2135,18 @@
             "state": "translated",
             "value": "Backup"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cópia de segurança"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "备份"
+          }
         }
       }
     },
@@ -1504,6 +2176,18 @@
             "state": "translated",
             "value": "Backup ripristinato."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cópia de segurança restaurada."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "备份已恢复。"
+          }
         }
       }
     },
@@ -1532,6 +2216,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diventa sponsor"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seja um patrocinador"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成为赞助者"
           }
         }
       }
@@ -1565,6 +2261,18 @@
             "state": "translated",
             "value": "Yahoo Finance non raggiungibile"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível contactar o Yahoo Finance"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法连接 Yahoo Finance"
+          }
         }
       }
     },
@@ -1593,6 +2301,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Annulla"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         }
       }
@@ -1623,16 +2343,58 @@
             "state": "translated",
             "value": "Liquidità"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liquidez"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现金"
+          }
         }
       }
     },
     "Changed positions: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geänderte Positionen: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posiciones modificadas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Positions modifiées : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Posizioni modificate: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posições alteradas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已更改的持仓：%@"
           }
         }
       }
@@ -1663,6 +2425,18 @@
             "state": "translated",
             "value": "Scegli un portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha uma carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择投资组合"
+          }
         }
       }
     },
@@ -1692,17 +2466,23 @@
             "state": "translated",
             "value": "Scegli un titolo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha um título"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择股票"
+          }
         }
       }
     },
     "Choose which copy to keep. The other one is replaced.": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Scegli quale copia tenere: l'altra verrà sostituita."
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -1719,6 +2499,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choisissez la copie à conserver. L'autre sera remplacée."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli quale copia tenere: l'altra verrà sostituita."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha que cópia manter. A outra será substituída."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请选择要保留的副本，另一份将被替换。"
           }
         }
       }
@@ -1749,6 +2547,18 @@
             "state": "translated",
             "value": "Cancella tutto"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar tudo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部清除"
+          }
         }
       }
     },
@@ -1777,6 +2587,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancella tutti gli avvisi"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar todos os alertas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除所有提醒"
           }
         }
       }
@@ -1807,6 +2629,18 @@
             "state": "translated",
             "value": "Cancella tutte le notifiche di portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar todas as notificações de carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除所有投资组合通知"
+          }
         }
       }
     },
@@ -1835,6 +2669,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Colori"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "颜色"
           }
         }
       }
@@ -1865,6 +2711,18 @@
             "state": "translated",
             "value": "Nome società"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome da empresa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公司名称"
+          }
         }
       }
     },
@@ -1894,22 +2752,34 @@
             "state": "translated",
             "value": "Condizione"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Condição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "条件"
+          }
         }
       }
     },
     "Connect": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collega"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Verbinden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectar"
           }
         },
         "fr": {
@@ -1918,10 +2788,22 @@
             "value": "Connecter"
           }
         },
-        "es": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conectar"
+            "value": "Collega"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接"
           }
         }
       }
@@ -1929,16 +2811,16 @@
     "Connected": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collegato"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Verbunden"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
           }
         },
         "fr": {
@@ -1947,10 +2829,22 @@
             "value": "Connecté"
           }
         },
-        "es": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Conectado"
+            "value": "Collegato"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ligado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
           }
         }
       }
@@ -1981,6 +2875,18 @@
             "state": "translated",
             "value": "Contatti"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contacto"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "联系"
+          }
         }
       }
     },
@@ -2009,6 +2915,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Costo di carico"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço médio de custo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成本基础"
           }
         }
       }
@@ -2039,6 +2957,18 @@
             "state": "translated",
             "value": "Impossibile importare il file selezionato."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível importar o ficheiro selecionado."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法导入所选文件。"
+          }
         }
       }
     },
@@ -2067,6 +2997,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossibile preparare il file per l'esportazione."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível preparar o ficheiro para exportar."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法准备导出文件。"
           }
         }
       }
@@ -2097,6 +3039,18 @@
             "state": "translated",
             "value": "Impossibile leggere il file selezionato."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler o ficheiro selecionado."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取所选文件。"
+          }
         }
       }
     },
@@ -2125,6 +3079,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Crea"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建"
           }
         }
       }
@@ -2155,6 +3121,18 @@
             "state": "translated",
             "value": "Crea prima un portafoglio, poi aggiungi le notifiche."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie primeiro uma carteira e depois adicione as notificações."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先创建投资组合，再添加通知。"
+          }
         }
       }
     },
@@ -2183,6 +3161,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Crea prima un portafoglio, poi aggiungi posizioni dalla watchlist."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie primeiro uma carteira e depois adicione posições a partir da lista de observação."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先创建投资组合，再从自选股添加持仓。"
           }
         }
       }
@@ -2213,6 +3203,18 @@
             "state": "translated",
             "value": "Crea un portafoglio per seguire il P&L delle tue posizioni."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crie uma carteira para acompanhar os ganhos e perdas das suas posições."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "创建投资组合，跟踪持仓盈亏。"
+          }
         }
       }
     },
@@ -2242,16 +3244,58 @@
             "state": "translated",
             "value": "Valuta"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moeda"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "货币"
+          }
         }
       }
     },
     "Dark": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dunkel"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "oscuro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sombre"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "scuro"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "escuro"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深色"
           }
         }
       }
@@ -2282,6 +3326,18 @@
             "state": "translated",
             "value": "File dati recuperato"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ficheiro de dados recuperado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据文件已恢复"
+          }
         }
       }
     },
@@ -2310,6 +3366,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Data"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日期"
           }
         }
       }
@@ -2340,6 +3408,18 @@
             "state": "translated",
             "value": "Giorno"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dia"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当日"
+          }
         }
       }
     },
@@ -2368,6 +3448,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intervallo giornaliero"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faixa do dia"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日内区间"
           }
         }
       }
@@ -2398,6 +3490,18 @@
             "state": "translated",
             "value": "Elimina"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除"
+          }
         }
       }
     },
@@ -2427,16 +3531,58 @@
             "state": "translated",
             "value": "Dettagli"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalhes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "详情"
+          }
         }
       }
     },
     "Discord alerts": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discord-Benachrichtigungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avisos de Discord"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertes Discord"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Avvisi Discord"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas do Discord"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discord 提醒"
           }
         }
       }
@@ -2444,10 +3590,40 @@
     "Discord webhook": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discord-Webhook"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook de Discord"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook Discord"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Webhook Discord"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook do Discord"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discord Webhook"
           }
         }
       }
@@ -2478,6 +3654,18 @@
             "state": "translated",
             "value": "Fine"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
         }
       }
     },
@@ -2506,6 +3694,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modifica posizione"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar posição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑持仓"
           }
         }
       }
@@ -2536,6 +3736,18 @@
             "state": "translated",
             "value": "Attiva"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启"
+          }
         }
       }
     },
@@ -2564,6 +3776,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Attivale in Impostazioni iOS per ricevere gli avvisi."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ative-as nas Definições do iOS para receber alertas."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在 iOS 设置中开启，以接收提醒。"
           }
         }
       }
@@ -2594,6 +3818,18 @@
             "state": "translated",
             "value": "Ti piace %@?"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está a gostar do %@?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜欢 %@ 吗？"
+          }
         }
       }
     },
@@ -2623,22 +3859,34 @@
             "state": "translated",
             "value": "Ti piace StockDock?"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Está gostando do StockDock?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜欢 StockDock 吗？"
+          }
         }
       }
     },
     "Error": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Errore"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Fehler"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error"
           }
         },
         "fr": {
@@ -2647,10 +3895,22 @@
             "value": "Erreur"
           }
         },
-        "es": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Error"
+            "value": "Errore"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误"
           }
         }
       }
@@ -2681,6 +3941,18 @@
             "state": "translated",
             "value": "Stato del mercato"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado do mercado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "市场状态"
+          }
         }
       }
     },
@@ -2709,6 +3981,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Esporta"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出"
           }
         }
       }
@@ -2739,6 +4023,18 @@
             "state": "translated",
             "value": "Esporta backup"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar cópia de segurança"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出备份"
+          }
         }
       }
     },
@@ -2768,16 +4064,58 @@
             "state": "translated",
             "value": "Esporta solo i portafogli"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar só as carteiras"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅导出投资组合"
+          }
         }
       }
     },
     "Extended hours (Pre/Post)": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erweiterte Zeiten (Pre/Post)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horario ampliado (Pre/Post)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heures étendues (Pré/Post)"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Orario esteso (Pre/Post)"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horário estendido (Pré/Pós)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "盘前/盘后"
           }
         }
       }
@@ -2808,6 +4146,18 @@
             "state": "translated",
             "value": "Filtra"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "筛选"
+          }
         }
       }
     },
@@ -2836,6 +4186,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Carattere"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de Letra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字体"
           }
         }
       }
@@ -2866,6 +4228,18 @@
             "state": "translated",
             "value": "Famiglia carattere"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Família do tipo de letra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字体"
+          }
         }
       }
     },
@@ -2895,16 +4269,28 @@
             "state": "translated",
             "value": "Gratis e open source, per sempre."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grátis e open source, para sempre."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "永久免费且开源。"
+          }
         }
       }
     },
     "From": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dal"
+            "value": "Von"
           }
         },
         "es": {
@@ -2919,10 +4305,22 @@
             "value": "Du"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Von"
+            "value": "Dal"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从"
           }
         }
       }
@@ -2953,6 +4351,18 @@
             "state": "translated",
             "value": "Da %@ il %@ a %@ il %@."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De %@ em %@ para %@ em %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 %2$@ 的 %1$@ 到 %4$@ 的 %3$@。"
+          }
         }
       }
     },
@@ -2982,6 +4392,18 @@
             "state": "translated",
             "value": "Colore guadagno"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor de ganho"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上涨颜色"
+          }
         }
       }
     },
@@ -3010,6 +4432,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Generali"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geral"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通用"
           }
         }
       }
@@ -3043,6 +4477,18 @@
             "state": "translated",
             "value": "Nascondi saldi"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultar saldos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐藏余额"
+          }
         }
       }
     },
@@ -3071,6 +4517,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Perpetuo Hyperliquid (trade.xyz), scambiato 24/7 — non è il prezzo ufficiale di borsa"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perpétuo da Hyperliquid (trade.xyz), negociado 24/7 — não é o preço oficial da bolsa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hyperliquid 永续合约（trade.xyz），全天候交易——非交易所官方价格"
           }
         }
       }
@@ -3101,6 +4559,18 @@
             "state": "translated",
             "value": "La adoro! ⭐️"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adoro! ⭐️"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "很喜欢！⭐️"
+          }
         }
       }
     },
@@ -3128,6 +4598,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Se rispondi No, questo iPhone tiene i suoi dati e li manda agli altri dispositivi."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se responder Não, este iPhone mantém os seus dados e envia-os para os outros dispositivos."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果选择“否”，这台 iPhone 会保留自己的数据，并发送到你的其他设备。"
           }
         }
       }
@@ -3157,6 +4639,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Importa"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入"
           }
         }
       }
@@ -3253,6 +4747,36 @@
               }
             }
           }
+        },
+        "pt": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Importada %lld carteira."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Importadas %lld carteiras."
+                }
+              }
+            }
+          }
+        },
+        "zh-Hans": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "已导入 %lld 个投资组合。"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -3281,6 +4805,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Importa…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入…"
           }
         }
       }
@@ -3311,6 +4847,18 @@
             "state": "translated",
             "value": "Investito"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Investido"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已投资"
+          }
         }
       }
     },
@@ -3339,6 +4887,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Note legali"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informações legais"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "法律信息"
           }
         }
       }
@@ -3369,6 +4929,18 @@
             "state": "translated",
             "value": "Leva (es. 2)"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alavancagem (ex. 2)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "杠杆（例如 2）"
+          }
         }
       }
     },
@@ -3397,6 +4969,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La leva deve essere un numero."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A alavancagem tem de ser um número."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "杠杆必须是数字。"
           }
         }
       }
@@ -3427,16 +5011,58 @@
             "state": "translated",
             "value": "La leva deve essere maggiore di zero."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A alavancagem tem de ser maior que zero."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "杠杆必须大于零。"
+          }
         }
       }
     },
     "Light": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hell"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "claro"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "clair"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "chiaro"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "claro"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浅色"
           }
         }
       }
@@ -3467,6 +5093,18 @@
             "state": "translated",
             "value": "Colore perdita"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor de perda"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下跌颜色"
+          }
         }
       }
     },
@@ -3495,6 +5133,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Manuale"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "manual"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手动"
           }
         }
       }
@@ -3525,6 +5175,18 @@
             "state": "translated",
             "value": "Forse più tardi"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talvez mais tarde"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以后再说"
+          }
         }
       }
     },
@@ -3553,6 +5215,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Inoltra a Discord/Slack"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reencaminhar para Discord/Slack"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步发送到 Discord/Slack"
           }
         }
       }
@@ -3583,6 +5257,18 @@
             "state": "translated",
             "value": "Nome"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名称"
+          }
         }
       }
     },
@@ -3612,6 +5298,18 @@
             "state": "translated",
             "value": "Nuovo avviso"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo alerta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新提醒"
+          }
         }
       }
     },
@@ -3639,6 +5337,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nuovi dati da iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novos dados do iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自 iCloud 的新数据"
           }
         }
       }
@@ -3669,6 +5379,18 @@
             "state": "translated",
             "value": "Nuova notifica"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova notificação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新通知"
+          }
         }
       }
     },
@@ -3698,16 +5420,58 @@
             "state": "translated",
             "value": "Nuovo portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新建投资组合"
+          }
         }
       }
     },
     "New portfolios: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Portfolios: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteras nuevas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveaux portefeuilles : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Portafogli nuovi: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteiras novas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新投资组合：%@"
           }
         }
       }
@@ -3715,10 +5479,40 @@
     "New positions: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue Positionen: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posiciones nuevas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelles positions : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Posizioni nuove: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posições novas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新持仓：%@"
           }
         }
       }
@@ -3749,6 +5543,18 @@
             "state": "translated",
             "value": "Notizie"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notícias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新闻"
+          }
         }
       }
     },
@@ -3777,6 +5583,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "No"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "否"
           }
         }
       }
@@ -3807,6 +5625,18 @@
             "state": "translated",
             "value": "Nessun dato"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem dados"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无数据"
+          }
         }
       }
     },
@@ -3835,6 +5665,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nessuna connessione a internet"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem ligação à internet"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无网络连接"
           }
         }
       }
@@ -3865,6 +5707,18 @@
             "state": "translated",
             "value": "Ancora nessuna notizia"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem notícias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无新闻"
+          }
         }
       }
     },
@@ -3893,6 +5747,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ancora nessuna notifica di portafoglio."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há notificações da carteira."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无投资组合通知。"
           }
         }
       }
@@ -3923,6 +5789,18 @@
             "state": "translated",
             "value": "Nessun portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem carteiras"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无投资组合"
+          }
         }
       }
     },
@@ -3951,6 +5829,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ancora nessun portafoglio"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem carteiras"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无投资组合"
           }
         }
       }
@@ -3981,6 +5871,18 @@
             "state": "translated",
             "value": "Ancora nessun avviso di prezzo. Aggiungine uno per un titolo che segui."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda não há alertas de preço. Adicione um para qualquer título que acompanhe."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无价格提醒。可为任何关注的股票添加。"
+          }
         }
       }
     },
@@ -4010,6 +5912,18 @@
             "state": "translated",
             "value": "Ancora nessun simbolo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda sem símbolos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无代码"
+          }
         }
       }
     },
@@ -4038,16 +5952,58 @@
             "state": "translated",
             "value": "No, tieni i miei"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não, manter os meus"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "否，保留我的"
+          }
         }
       }
     },
     "None": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "keiner"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ninguno"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aucun"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "nessuno"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nenhum"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无"
           }
         }
       }
@@ -4078,6 +6034,18 @@
             "state": "translated",
             "value": "Non è un URL webhook Discord/Slack valido"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é um URL de webhook Discord/Slack válido"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不是有效的 Discord/Slack Webhook URL"
+          }
         }
       }
     },
@@ -4106,6 +6074,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non molto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem por isso"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不太喜欢"
           }
         }
       }
@@ -4136,6 +6116,18 @@
             "state": "translated",
             "value": "Notifiche"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通知"
+          }
         }
       }
     },
@@ -4164,6 +6156,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notifiche disattivate"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As notificações estão desativadas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通知已关闭"
           }
         }
       }
@@ -4194,16 +6198,58 @@
             "state": "translated",
             "value": "OK"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
         }
       }
     },
     "Off": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "aus"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desactivado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "désactivé"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "spento"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "desativado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关"
           }
         }
       }
@@ -4211,10 +6257,40 @@
     "On": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "an"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "activado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "activé"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "attivo"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ativado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开"
           }
         }
       }
@@ -4245,6 +6321,18 @@
             "state": "translated",
             "value": "Su questo dispositivo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neste dispositivo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此设备上"
+          }
         }
       }
     },
@@ -4273,6 +6361,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri Impostazioni"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir Definições"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开设置"
           }
         }
       }
@@ -4303,6 +6403,18 @@
             "state": "translated",
             "value": "Originale"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始货币"
+          }
         }
       }
     },
@@ -4331,6 +6443,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Notte e weekend (Hyperliquid)"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noite e fins de semana (Hyperliquid)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "夜间和周末（Hyperliquid）"
           }
         }
       }
@@ -4361,6 +6485,18 @@
             "state": "translated",
             "value": "P&L"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "P&L"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "盈亏"
+          }
         }
       }
     },
@@ -4389,6 +6525,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "P&L %@%@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "G/P %@%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "盈亏 %@%@"
           }
         }
       }
@@ -4419,6 +6567,18 @@
             "state": "translated",
             "value": "Percentuale"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percentagem"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "百分比"
+          }
         }
       }
     },
@@ -4448,16 +6608,58 @@
             "state": "translated",
             "value": "Decimali percentuale: %lld"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casas decimais da percentagem: %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "百分比小数位：%lld"
+          }
         }
       }
     },
     "Percentage decimals": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dezimalstellen Prozent"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Decimales de porcentajes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Décimales des pourcentages"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Decimali percentuali"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casas decimais (%)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "百分比小数位"
           }
         }
       }
@@ -4488,16 +6690,28 @@
             "state": "translated",
             "value": "Performance"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desempenho"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表现"
+          }
         }
       }
     },
     "Period": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Periodo"
+            "value": "Zeitraum"
           }
         },
         "es": {
@@ -4512,10 +6726,22 @@
             "value": "Période"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zeitraum"
+            "value": "Periodo"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Período"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周期"
           }
         }
       }
@@ -4546,6 +6772,18 @@
             "state": "translated",
             "value": "Prezzo del future perpetuo quando non c'è sessione Pre/Post, non la quotazione ufficiale"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço do futuro perpétuo quando não há sessão Pre/Post, não a cotação oficial"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无盘前/盘后交易时的永续合约价格，非官方报价"
+          }
         }
       }
     },
@@ -4574,6 +6812,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pizzica per zoomare · tieni premuto per ispezionare"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Junte os dedos para ampliar · mantenha premido para ver os valores"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "双指缩放 · 按住查看数值"
           }
         }
       }
@@ -4604,6 +6854,18 @@
             "state": "translated",
             "value": "Portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "投资组合"
+          }
         }
       }
     },
@@ -4632,6 +6894,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Valuta del portafoglio"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moeda da carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "投资组合货币"
           }
         }
       }
@@ -4662,6 +6936,18 @@
             "state": "translated",
             "value": "Notifiche di portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notificações de carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "投资组合通知"
+          }
         }
       }
     },
@@ -4690,6 +6976,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Portafogli"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteiras"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "投资组合"
           }
         }
       }
@@ -4720,6 +7018,18 @@
             "state": "translated",
             "value": "Posizione"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "方向"
+          }
         }
       }
     },
@@ -4748,6 +7058,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dati della posizione"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detalhes da posição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持仓信息"
           }
         }
       }
@@ -4778,6 +7100,18 @@
             "state": "translated",
             "value": "Posizione rimossa"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posição removida"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持仓已移除"
+          }
         }
       }
     },
@@ -4806,6 +7140,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posizioni"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posições"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "持仓"
           }
         }
       }
@@ -4836,6 +7182,18 @@
             "state": "translated",
             "value": "Prezzo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preço"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价格"
+          }
         }
       }
     },
@@ -4864,6 +7222,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Avvisi di prezzo"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alertas de preço"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价格提醒"
           }
         }
       }
@@ -4894,6 +7264,18 @@
             "state": "translated",
             "value": "Grafico del prezzo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico de preço"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价格图表"
+          }
         }
       }
     },
@@ -4922,6 +7304,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Storico prezzi"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histórico de preços"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价格历史"
           }
         }
       }
@@ -4952,6 +7346,18 @@
             "state": "translated",
             "value": "I prezzi si aggiorneranno appena tornerai online."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os preços serão atualizados assim que voltar a estar online."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复联网后价格会立即更新。"
+          }
         }
       }
     },
@@ -4980,6 +7386,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Data di acquisto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data de compra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "购买日期"
           }
         }
       }
@@ -5010,6 +7428,18 @@
             "state": "translated",
             "value": "Quantità"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quantidade"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数量"
+          }
         }
       }
     },
@@ -5038,6 +7468,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La quantità deve essere un numero."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A quantidade tem de ser um número."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数量必须是数字。"
           }
         }
       }
@@ -5068,6 +7510,18 @@
             "state": "translated",
             "value": "La quantità deve essere maggiore di zero."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A quantidade tem de ser maior que zero."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数量必须大于零。"
+          }
         }
       }
     },
@@ -5096,6 +7550,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Valuta di quotazione"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moeda de cotação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "报价货币"
           }
         }
       }
@@ -5126,6 +7592,18 @@
             "state": "translated",
             "value": "Intervallo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "区间"
+          }
         }
       }
     },
@@ -5154,6 +7632,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Intervallo da %@ a %@, attualmente %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo de %@ a %@, atualmente %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "区间 %@ 至 %@，当前 %@"
           }
         }
       }
@@ -5184,6 +7674,18 @@
             "state": "translated",
             "value": "Valuta l'app"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avaliar a app"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "给 App 评分"
+          }
         }
       }
     },
@@ -5212,6 +7714,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riarma"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reativar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新启用"
           }
         }
       }
@@ -5242,16 +7756,58 @@
             "state": "translated",
             "value": "Notizie correlate"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notícias relacionadas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相关新闻"
+          }
         }
       }
     },
     "Removed from watchlist: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus der Watchlist entfernt: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitados de la lista de seguimiento: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retirés de la liste de suivi : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Tolti dalla watchlist: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removidos da lista de observação: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已从自选股移除：%@"
           }
         }
       }
@@ -5259,10 +7815,40 @@
     "Removed portfolios: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernte Portfolios: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteras quitadas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portefeuilles retirés : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Portafogli tolti: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteiras removidas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已移除的投资组合：%@"
           }
         }
       }
@@ -5270,10 +7856,40 @@
     "Removed positions: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernte Positionen: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posiciones quitadas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Positions retirées : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Posizioni tolte: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posições removidas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已移除的持仓：%@"
           }
         }
       }
@@ -5304,6 +7920,18 @@
             "state": "translated",
             "value": "Rinomina"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudar o nome"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重命名"
+          }
         }
       }
     },
@@ -5333,16 +7961,58 @@
             "state": "translated",
             "value": "Rinomina portafoglio"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mudar o nome da carteira"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重命名投资组合"
+          }
         }
       }
     },
     "Renamed portfolios: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbenannte Portfolios: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteras renombradas: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portefeuilles renommés : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Portafogli rinominati: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carteiras renomeadas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已重命名的投资组合：%@"
           }
         }
       }
@@ -5373,6 +8043,18 @@
             "state": "translated",
             "value": "Sostituisci tutto"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir tudo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部替换"
+          }
         }
       }
     },
@@ -5401,6 +8083,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ripristina"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置"
           }
         }
       }
@@ -5431,6 +8125,18 @@
             "state": "translated",
             "value": "Ripristina tutte le impostazioni"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor todas as definições"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置所有设置"
+          }
         }
       }
     },
@@ -5459,6 +8165,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ripristinare tutte le impostazioni ai valori predefiniti? Watchlist e portafogli restano."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor todas as definições nos valores predefinidos? A lista de observação e as carteiras mantêm-se."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将所有设置恢复为默认值？自选股和投资组合会保留。"
           }
         }
       }
@@ -5489,6 +8207,18 @@
             "state": "translated",
             "value": "Ripristina predefinito"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor predefinição"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复默认"
+          }
         }
       }
     },
@@ -5517,6 +8247,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ripristina predefiniti"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor predefinições"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复默认值"
           }
         }
       }
@@ -5547,6 +8289,18 @@
             "state": "translated",
             "value": "Ripristinare questo backup? Sostituirà watchlist, portafogli, avvisi e impostazioni attuali."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar esta cópia de segurança? Substitui a lista de observação, as carteiras, os alertas e as definições atuais."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复此备份？它将替换当前的自选股、投资组合、提醒和设置。"
+          }
         }
       }
     },
@@ -5575,6 +8329,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Riprova"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tentar novamente"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
           }
         }
       }
@@ -5605,6 +8371,18 @@
             "state": "translated",
             "value": "SHORT"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHORT"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空头"
+          }
         }
       }
     },
@@ -5633,6 +8411,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Salva"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guardar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
           }
         }
       }
@@ -5663,6 +8453,18 @@
             "state": "translated",
             "value": "Cerca simbolo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pesquisar símbolo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索代码"
+          }
         }
       }
     },
@@ -5692,16 +8494,58 @@
             "state": "translated",
             "value": "Invia test"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar teste"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送测试"
+          }
         }
       }
     },
     "Set": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "eingerichtet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "configurado"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "configuré"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "impostato"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "configurado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已设置"
           }
         }
       }
@@ -5732,6 +8576,18 @@
             "state": "translated",
             "value": "Imposta data di acquisto"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definir data de compra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置买入日期"
+          }
         }
       }
     },
@@ -5761,16 +8617,58 @@
             "state": "translated",
             "value": "Impostazioni"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
         }
       }
     },
     "Settings changed": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geänderte Einstellungen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes cambiados"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages modifiés"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Impostazioni cambiate"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições alteradas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置已更改"
           }
         }
       }
@@ -5778,10 +8676,40 @@
     "Settings changed: %@": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geänderte Einstellungen: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes cambiados: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages modifiés : %@"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Impostazioni cambiate: %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições alteradas: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置已更改：%@"
           }
         }
       }
@@ -5812,6 +8740,18 @@
             "state": "translated",
             "value": "Posizione short"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posição curta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空头持仓"
+          }
         }
       }
     },
@@ -5840,6 +8780,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Posizioni short e leva"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posições vendidas e alavancagem"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "做空与杠杆"
           }
         }
       }
@@ -5870,6 +8822,18 @@
             "state": "translated",
             "value": "Mostra scheda Notizie"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar aba Notícias"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示新闻标签"
+          }
         }
       }
     },
@@ -5898,6 +8862,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra saldi"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar saldos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示余额"
           }
         }
       }
@@ -5928,17 +8904,23 @@
             "state": "translated",
             "value": "Mostra after hours"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar pré e pós-mercado"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示盘前盘后"
+          }
         }
       }
     },
     "Sign in to iCloud in the iPhone Settings, then try again.": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Accedi a iCloud dalle Impostazioni dell'iPhone, poi riprova."
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -5955,6 +8937,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Connectez-vous à iCloud dans les Réglages de l'iPhone, puis réessayez."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accedi a iCloud dalle Impostazioni dell'iPhone, poi riprova."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inicie sessão no iCloud nas Definições do iPhone e tente novamente."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在 iPhone 设置中登录 iCloud，然后重试。"
           }
         }
       }
@@ -5985,22 +8985,34 @@
             "state": "translated",
             "value": "Dimensione: %lld"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho: %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大小：%lld"
+          }
         }
       }
     },
     "Soon": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Presto"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Bald"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronto"
           }
         },
         "fr": {
@@ -6009,10 +9021,22 @@
             "value": "Bientôt"
           }
         },
-        "es": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pronto"
+            "value": "Presto"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em breve"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将推出"
           }
         }
       }
@@ -6043,6 +9067,18 @@
             "state": "translated",
             "value": "Valuta dei prezzi"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moeda do preço da ação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "股票价格货币"
+          }
         }
       }
     },
@@ -6071,6 +9107,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "All'avvio StockDock non è riuscita a leggere i dati salvati ed è ripartita da zero. Il file precedente è stato conservato come %@ nella cartella dell'app, quindi non è stato sovrascritto nulla."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ao abrir, o StockDock não conseguiu ler os dados guardados e começou do zero. O ficheiro anterior foi guardado como %@ na pasta da app, por isso nada foi substituído."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StockDock 启动时无法读取已保存的数据，已重新开始。旧文件已在 App 文件夹中保留为 %@，没有覆盖任何内容。"
           }
         }
       }
@@ -6101,6 +9149,18 @@
             "state": "translated",
             "value": "Supporto"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apoio"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持"
+          }
         }
       }
     },
@@ -6129,6 +9189,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Simbolo"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Símbolo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代码"
           }
         }
       }
@@ -6159,16 +9231,28 @@
             "state": "translated",
             "value": "Simbolo o società"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Símbolo ou empresa"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "代码或公司"
+          }
         }
       }
     },
     "Sync": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sincronizza"
+            "value": "Synchronisieren"
           }
         },
         "es": {
@@ -6183,22 +9267,28 @@
             "value": "Synchroniser"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Synchronisieren"
+            "value": "Sincronizza"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步"
           }
         }
       }
     },
     "Sync with iCloud": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sincronizza con iCloud"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -6216,16 +9306,64 @@
             "state": "translated",
             "value": "Synchroniser avec iCloud"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizza con iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar com o iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过 iCloud 同步"
+          }
         }
       }
     },
     "System": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "wie das System"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "como el sistema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "comme le système"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "come il sistema"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "como o sistema"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
           }
         }
       }
@@ -6256,6 +9394,18 @@
             "state": "translated",
             "value": "SCATTATO"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACIONADO"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已触发"
+          }
         }
       }
     },
@@ -6284,6 +9434,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Condizioni d'uso"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Termos de utilização"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用条款"
           }
         }
       }
@@ -6314,6 +9476,18 @@
             "state": "translated",
             "value": "Impossibile leggere questo backup."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler esta cópia de segurança."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取此备份。"
+          }
         }
       }
     },
@@ -6342,6 +9516,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Questo file non è un backup né un'esportazione di portafogli di StockDock."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este ficheiro não é uma cópia de segurança nem uma exportação de carteiras do StockDock."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此文件不是 StockDock 备份或投资组合导出文件。"
           }
         }
       }
@@ -6372,6 +9558,18 @@
             "state": "translated",
             "value": "Il servizio prezzi non risponde. Di solito si risolve da solo."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O serviço de preços não está a responder. Normalmente resolve-se sozinho."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价格服务无响应。通常会自行恢复。"
+          }
         }
       }
     },
@@ -6400,6 +9598,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tema"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主题"
           }
         }
       }
@@ -6430,6 +9640,18 @@
             "state": "translated",
             "value": "Elimina tutte le notifiche di portafoglio. L'operazione non è reversibile."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apaga todas as notificações da carteira. Não é possível anular."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这将删除所有投资组合通知，且无法撤销。"
+          }
         }
       }
     },
@@ -6458,6 +9680,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Elimina tutti gli avvisi di prezzo. L'operazione non è reversibile."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apaga todos os alertas de preço. Não é possível anular."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这将删除所有价格提醒，且无法撤销。"
           }
         }
       }
@@ -6488,6 +9722,18 @@
             "state": "translated",
             "value": "La tacca indica il tuo prezzo medio di carico"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A marca indica o seu preço médio de compra"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刻度标记为你的平均买入价"
+          }
         }
       }
     },
@@ -6517,16 +9763,28 @@
             "state": "translated",
             "value": "Titolo, editore o simbolo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Título, editor ou símbolo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标题、发布者或代码"
+          }
         }
       }
     },
     "To": {
       "extractionState": "manual",
       "localizations": {
-        "it": {
+        "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Al"
+            "value": "Bis"
           }
         },
         "es": {
@@ -6541,10 +9799,22 @@
             "value": "Au"
           }
         },
-        "de": {
+        "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bis"
+            "value": "Al"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Até"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "至"
           }
         }
       }
@@ -6575,6 +9845,18 @@
             "state": "translated",
             "value": "Valore totale"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor total"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总价值"
+          }
         }
       }
     },
@@ -6604,17 +9886,23 @@
             "state": "translated",
             "value": "Tipo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "类型"
+          }
         }
       }
     },
     "Use the data in iCloud": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa i dati di iCloud"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -6632,17 +9920,29 @@
             "state": "translated",
             "value": "Utiliser les données d'iCloud"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa i dati di iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar os dados do iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 iCloud 中的数据"
+          }
         }
       }
     },
     "Use the data on this iPhone": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usa i dati di questo iPhone"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -6659,6 +9959,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Utiliser les données de cet iPhone"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa i dati di questo iPhone"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usar os dados deste iPhone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用这台 iPhone 上的数据"
           }
         }
       }
@@ -6689,6 +10007,18 @@
             "state": "translated",
             "value": "URL webhook valido"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL de webhook válido"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有效的 Webhook URL"
+          }
         }
       }
     },
@@ -6717,6 +10047,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Valore"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "价值"
           }
         }
       }
@@ -6747,6 +10089,18 @@
             "state": "translated",
             "value": "Grafico del valore"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gráfico do valor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "市值图表"
+          }
         }
       }
     },
@@ -6775,6 +10129,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il grafico si costruisce man mano che arrivano i prezzi"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O gráfico vai-se formando à medida que os preços carregam"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图表会随着价格加载逐步生成"
           }
         }
       }
@@ -6805,6 +10171,18 @@
             "state": "translated",
             "value": "Decimali dei valori"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Casas decimais (valores)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数值小数位"
+          }
         }
       }
     },
@@ -6833,6 +10211,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Versione"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本"
           }
         }
       }
@@ -6863,28 +10253,64 @@
             "state": "translated",
             "value": "Watchlist"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de Observação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自选股"
+          }
         }
       }
     },
     "Watchlist order": {
       "extractionState": "manual",
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reihenfolge der Watchlist"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orden de la lista de seguimiento"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordre de la liste de suivi"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
             "value": "Ordine della watchlist"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordem da lista de observação"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自选股排序"
           }
         }
       }
     },
     "Watchlist, portfolios and settings stay in sync with StockDock on your Mac through your iCloud.": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Watchlist, portafogli e impostazioni restano uguali a quelli di StockDock sul tuo Mac, tramite il tuo iCloud."
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -6901,6 +10327,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "La liste de suivi, les portefeuilles et les réglages restent synchronisés avec StockDock sur votre Mac via votre iCloud."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Watchlist, portafogli e impostazioni restano uguali a quelli di StockDock sul tuo Mac, tramite il tuo iCloud."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A lista de observação, as carteiras e as definições ficam sincronizadas com o StockDock no seu Mac através do seu iCloud."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自选股、投资组合和设置会通过你的 iCloud 与 Mac 上的 StockDock 保持同步。"
           }
         }
       }
@@ -6931,6 +10375,18 @@
             "state": "translated",
             "value": "URL webhook"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "URL do webhook"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook URL"
+          }
         }
       }
     },
@@ -6959,6 +10415,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Peso"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peso"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "权重"
           }
         }
       }
@@ -6989,6 +10457,18 @@
             "state": "translated",
             "value": "Entro"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dentro de"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时限"
+          }
         }
       }
     },
@@ -7017,6 +10497,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Senza data, il costo di carico usa il cambio di oggi e il grafico \"Tutto\" valuta questa posizione sull'intero periodo."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sem data, o custo de aquisição usa a taxa de câmbio de hoje e o gráfico \"Tudo\" avalia esta posição em todo o período."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不填日期时，成本按今天的汇率计算，“全部”图表会在整个区间内计入该持仓。"
           }
         }
       }
@@ -7047,6 +10539,18 @@
             "state": "translated",
             "value": "Sì"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sim"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "是"
+          }
         }
       }
     },
@@ -7075,17 +10579,23 @@
             "state": "translated",
             "value": "Sì, sincronizza"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sim, sincronizar"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "是，同步"
+          }
         }
       }
     },
     "Your data stays on this iPhone. Turn this on to keep it in sync with StockDock on your Mac.": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "I tuoi dati restano su questo iPhone. Attivala per tenerli sincronizzati con StockDock sul tuo Mac."
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -7102,6 +10612,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vos données restent sur cet iPhone. Activez cette option pour les synchroniser avec StockDock sur votre Mac."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I tuoi dati restano su questo iPhone. Attivala per tenerli sincronizzati con StockDock sul tuo Mac."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Os seus dados ficam neste iPhone. Ative esta opção para os manter sincronizados com o StockDock no seu Mac."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的数据保留在这台 iPhone 上。开启后可与 Mac 上的 StockDock 保持同步。"
           }
         }
       }
@@ -7132,6 +10660,18 @@
             "state": "translated",
             "value": "Il tuo feedback ci aiuta a migliorare l'app."
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A sua opinião ajuda-nos a melhorar a app."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的反馈能帮助我们改进 App。"
+          }
         }
       }
     },
@@ -7160,6 +10700,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "medio %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "méd. %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "均价 %@"
           }
         }
       }
@@ -7190,6 +10742,18 @@
             "state": "translated",
             "value": "in calo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "em queda"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下跌"
+          }
         }
       }
     },
@@ -7219,17 +10783,23 @@
             "state": "translated",
             "value": "in calo del %@ percento"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "em queda de %@ por cento"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下跌百分之 %@"
+          }
         }
       }
     },
     "iCloud": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -7247,17 +10817,29 @@
             "state": "translated",
             "value": "iCloud"
           }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
         }
       }
     },
     "iCloud already has StockDock data": {
       "localizations": {
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Su iCloud ci sono già dati di StockDock"
-          }
-        },
         "de": {
           "stringUnit": {
             "state": "translated",
@@ -7274,6 +10856,24 @@
           "stringUnit": {
             "state": "translated",
             "value": "iCloud contient déjà des données StockDock"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su iCloud ci sono già dati di StockDock"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O iCloud já tem dados do StockDock"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 中已有 StockDock 数据"
           }
         }
       }
@@ -7304,6 +10904,18 @@
             "state": "translated",
             "value": "ora %@"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "agora %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现价 %@"
+          }
         }
       }
     },
@@ -7332,6 +10944,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "pagato %@"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "pago %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "买入 %@"
           }
         }
       }
@@ -7362,6 +10986,18 @@
             "state": "translated",
             "value": "in rialzo"
           }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "em alta"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上涨"
+          }
         }
       }
     },
@@ -7390,6 +11026,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "in rialzo del %@ percento"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "em alta de %@ por cento"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上涨百分之 %@"
           }
         }
       }
