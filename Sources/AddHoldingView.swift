@@ -17,6 +17,7 @@ struct AddHoldingView: View {
     @State private var avgPrice = ""
     @State private var isShort = false
     @State private var leverage = ""
+    @State private var fees = ""
     @State private var purchaseDate = Date()
     /// Legacy/imported lots may genuinely have no date; forcing one on them
     /// would silently rewrite their cost basis at the wrong FX rate.
@@ -35,6 +36,7 @@ struct AddHoldingView: View {
         _isShort = State(initialValue: editing?.isShort ?? false)
         _leverage = State(initialValue: editing.flatMap { $0.leverage.map { NumberEntry.text($0, decimals: 2) } } ?? "")
         _purchaseDate = State(initialValue: editing?.purchaseDate ?? Date())
+        _fees = State(initialValue: editing.flatMap { $0.fees.map { NumberEntry.text($0, decimals: 2) } } ?? "")
         _hasPurchaseDate = State(initialValue: editing.map { $0.purchaseDate != nil } ?? true)
     }
 
@@ -52,6 +54,8 @@ struct AddHoldingView: View {
                         TextField("Quantity", text: $quantity)
                             .keyboardType(.decimalPad)
                         TextField(avgPriceLabel(selectedSymbol), text: $avgPrice)
+                            .keyboardType(.decimalPad)
+                        TextField(HoldingFormLabel.commissions(for: selectedSymbol, stocks: stocks), text: $fees)
                             .keyboardType(.decimalPad)
                         // The purchase date drives the historical FX rate used
                         // for the cost basis and the start of the "All" curve —
@@ -178,7 +182,8 @@ struct AddHoldingView: View {
                               quantity: isShort ? -qty : qty,
                               avgPrice: price,
                               purchaseDate: hasPurchaseDate ? purchaseDate : nil,
-                              leverage: lev)
+                              leverage: lev,
+                              fees: NumberEntry.parse(fees).flatMap { $0 > 0 ? $0 : nil })
         onSave(holding)
         dismiss()
     }

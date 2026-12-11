@@ -42,6 +42,7 @@ public enum HoldingGroups {
         return Holding(id: first.id, symbol: first.symbol, quantity: shares,
                        avgPrice: shares != 0 ? paid / shares : first.avgPrice,
                        purchaseDate: lots.compactMap(\.purchaseDate).min(), leverage: first.leverage,
-                       costRate: costRate, costRateCurrency: costRate == nil ? nil : first.costRateCurrency)
+                       costRate: costRate, costRateCurrency: costRate == nil ? nil : first.costRateCurrency,
+                       fees: lots.reduce(0) { $0 + $1.feesLocal } > 0 ? lots.reduce(0) { $0 + $1.feesLocal } : nil)
     }
 }

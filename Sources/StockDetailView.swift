@@ -136,6 +136,11 @@ struct StockDetailView: View {
             HStack {
                 Text("Price history").sectionLabelStyle()
                 Spacer()
+                if range != .day, let q = quote, !history.isEmpty {
+                    PeriodChangeLabel(points: history,
+                                      livePrice: allHoursService.livePrice(for: q, extendedHours: storage.showExtendedHours),
+                                      display: display)
+                }
             }
 
             rangePicker

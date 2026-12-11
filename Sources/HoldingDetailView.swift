@@ -162,12 +162,20 @@ struct HoldingDetailView: View {
 
     private func chartCard(_ h: Holding) -> some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Price history").sectionLabelStyle()
+            let hist = history(h.symbol)
+            HStack {
+                Text("Price history").sectionLabelStyle()
+                Spacer()
+                if range != .day, let q = quote, !hist.isEmpty {
+                    PeriodChangeLabel(points: hist,
+                                      livePrice: allHoursService.livePrice(for: q, extendedHours: storage.showExtendedHours),
+                                      display: display)
+                }
+            }
             Picker("Range", selection: $range) {
                 ForEach(HoldingChartRange.allCases) { r in Text(r.rawValue).tag(r) }
             }
             .pickerStyle(.segmented)
-            let hist = history(h.symbol)
             if hist.isEmpty {
                 HStack { Spacer(); ProgressView(); Spacer() }.frame(height: 220)
             } else {
