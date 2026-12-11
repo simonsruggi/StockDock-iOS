@@ -16,6 +16,7 @@ RECORD TYPE Holding (
     leverage     DOUBLE,
     costRate     DOUBLE,
     costRateCurrency STRING,
+    fees         DOUBLE,
     GRANT WRITE TO "_creator",
     GRANT CREATE TO "_creator",
     GRANT READ TO "_creator"
