@@ -54,7 +54,8 @@ app](https://github.com/simonsruggi/StockDock).
   arrive from another device, StockDock asks before applying them; say no
   and this device keeps its data and sends it to the others.
 - **News** — headlines for the symbols you follow.
-- **Localized** — English, Italian, Spanish, French and German.
+- **Localized** — English, Italian, German, French, Spanish, Portuguese and
+  Simplified Chinese, like the Mac app.
 
 ## How it works
 
