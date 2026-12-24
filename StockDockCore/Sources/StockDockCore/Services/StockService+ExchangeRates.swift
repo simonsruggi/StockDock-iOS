@@ -130,53 +130,40 @@ extension StockService {
     /// dropped request left every converted figure stranded in its own currency
     /// until the next poll minutes later. One retry covers the transient case.
     private func fetchExchangeRate(from: String, to: String) async {
-        let symbol = "\(from)\(to)=X"
-        let encoded = symbol.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? symbol
-        guard let url = URL(string: "https://query1.finance.yahoo.com/v8/finance/chart/\(encoded)?interval=1d&range=1d") else { return }
-
+        let unit = CurrencyUnit(from)
+        guard unit.whole != to else {
+            exchangeRates["\(from)\(to)"] = unit.factor
+            return
+        }
         for attempt in 0..<2 {
             if attempt > 0 { try? await Task.sleep(nanoseconds: 1_000_000_000) }
-            do {
-                let (data, _) = try await session.data(from: url)
-                let response = try JSONDecoder().decode(YahooChartResponse.self, from: data)
-                if let result = response.chart.result?.first {
-                    exchangeRates["\(from)\(to)"] = result.meta.regularMarketPrice
-                    return
-                }
-            } catch {
+            if let rate = await pairRate(from: unit.whole, to: to) {
+                exchangeRates["\(from)\(to)"] = rate * unit.factor
+                return
             }
         }
-        if let ecb = await ECBRateClient.rate(from: from, to: to) {
-            exchangeRates["\(from)\(to)"] = ecb.rate
+        if let ecb = await ECBRateClient.rate(from: unit.whole, to: to) {
+            exchangeRates["\(from)\(to)"] = ecb.rate * unit.factor
         }
     }
 
     private func fetchHistoricalExchangeRate(from: String, to: String, dateTimestamp: Int) async {
-        let symbol = "\(from)\(to)=X"
-        let encoded = symbol.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? symbol
-        let period1 = dateTimestamp
-        let period2 = dateTimestamp + 86400
-        guard let url = URL(string: "https://query1.finance.yahoo.com/v8/finance/chart/\(encoded)?interval=1d&period1=\(period1)&period2=\(period2)") else { return }
-
-        do {
-            let (data, _) = try await session.data(from: url)
-            let response = try JSONDecoder().decode(YahooChartResponse.self, from: data)
-            guard let result = response.chart.result?.first,
-                  let closes = result.indicators?.quote?.first?.close,
-                  !closes.isEmpty
-            else { return }
-            let validCloses = closes.compactMap { $0 }
-            guard let rate = validCloses.first else { return }
-            historicalRates["\(from)\(to):\(dateTimestamp)"] = rate
+        let unit = CurrencyUnit(from)
+        let key = "\(from)\(to):\(dateTimestamp)"
+        guard unit.whole != to else {
+            historicalRates[key] = unit.factor
             return
-        } catch {
+        }
+        if let rate = await pairRate(from: unit.whole, to: to, day: dateTimestamp) {
+            historicalRates[key] = rate * unit.factor
+            return
         }
         let formatter = DateFormatter()
         formatter.locale = Locale(identifier: "en_US_POSIX")
         formatter.dateFormat = "yyyy-MM-dd"
         let day = formatter.string(from: Date(timeIntervalSince1970: TimeInterval(dateTimestamp)))
-        if let ecb = await ECBRateClient.rate(from: from, to: to, day: day) {
-            historicalRates["\(from)\(to):\(dateTimestamp)"] = ecb.rate
+        if let ecb = await ECBRateClient.rate(from: unit.whole, to: to, day: day) {
+            historicalRates[key] = ecb.rate * unit.factor
         }
     }
 

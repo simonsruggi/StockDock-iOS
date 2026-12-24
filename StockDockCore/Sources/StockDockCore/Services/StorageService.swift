@@ -223,7 +223,11 @@ public class StorageService: ObservableObject {
 
     public var lastSelectedTab: String = "Watchlist"
 
-    public static let supportedCurrencies = ["EUR", "USD", "GBP", "CHF", "JPY", "CAD", "AUD"]
+    public static let supportedCurrencies = [
+        "EUR", "USD", "GBP", "CHF", "JPY", "CAD", "AUD",
+        "BRL", "CNY", "CZK", "DKK", "HKD", "HUF", "IDR", "ILS", "INR", "KRW", "MXN", "MYR",
+        "NOK", "NZD", "PLN", "SEK", "SGD", "THB", "TRY", "TWD", "ZAR",
+    ]
 
     /// Set by the app *before* first access to enable iCloud sync of the whole
     /// document (watchlist, portfolios, settings, history) across devices. When
