@@ -261,6 +261,8 @@ public class StorageService: ObservableObject {
     /// Changes from other devices waiting for the user's yes or no.
     var pendingRemoteSaved: [String: CKRecord] = [:]
     var pendingRemoteDeleted: Set<String> = []
+    /// Holdings from iCloud whose portfolio hasn't arrived yet.
+    var waitingHoldings: [CKRecord] = []
     /// Another device replaced the iCloud copy; waiting for the user.
     var pendingZoneReplace = false
     /// The iCloud copy against this device, read when the copy was replaced.
