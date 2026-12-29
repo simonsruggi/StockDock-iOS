@@ -58,6 +58,7 @@ struct StockDetailView: View {
                 headerCard
                 chartCard
                 statsCard
+                RelatedNewsCard(symbol: symbol)
             }
             .padding(16)
         }
@@ -77,6 +78,9 @@ struct StockDetailView: View {
             AlertsView(symbol: symbol)
         }
         .task(id: symbol) { await stocks.ensurePriceHistory(for: symbol) }
+        .task(id: quote?.name) {
+            if storage.showNewsTab { await stocks.ensureNews(for: symbol, name: quote?.name) }
+        }
         .task(id: range) { await loadRangeIfNeeded(range) }
     }
 

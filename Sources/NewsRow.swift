@@ -3,13 +3,9 @@ import StockDockCore
 
 struct NewsRow: View {
     let article: NewsArticle
+    @Environment(\.locale) private var locale
 
-    private var relativeDate: String {
-        guard article.publishTime > 0 else { return "" }
-        let formatter = RelativeDateTimeFormatter()
-        formatter.unitsStyle = .abbreviated
-        return formatter.localizedString(for: article.publishedAt, relativeTo: Date())
-    }
+    private var relativeDate: String { article.relativeTime(locale: locale) }
 
     /// Up to 2 related tickers, excluding the source symbol (already shown as the primary pill).
     private var extraTickers: [String] {

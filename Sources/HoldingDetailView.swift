@@ -17,7 +17,6 @@ struct HoldingDetailView: View {
     /// One enum-driven sheet, not two `.sheet(isPresented:)` on the same view —
     /// the same stacking that silently broke the edit sheet in PortfoliosView.
     @State private var activeSheet: HoldingSheet?
-    @Environment(\.openURL) private var openURL
 
     /// Live lookup so edits/price ticks reflect immediately.
     private var holding: Holding? {
@@ -73,12 +72,15 @@ struct HoldingDetailView: View {
                         statStrip(h)
                         fiftyTwoWeekCard(h)
                         factsCard(h)
-                        relatedNewsCard(h)
+                        RelatedNewsCard(symbol: h.symbol)
                     }
                     .padding(16)
                 }
                 .background(SD.background.ignoresSafeArea())
                 .navigationTitle(h.symbol)
+                .task(id: quote?.name) {
+                    if storage.showNewsTab { await stocks.ensureNews(for: h.symbol, name: quote?.name) }
+                }
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
                     ToolbarItem(placement: .topBarTrailing) {
@@ -279,41 +281,6 @@ struct HoldingDetailView: View {
             }
         }
         .premiumCard()
-    }
-
-    // MARK: - Related news
-
-    private func relatedNews(_ symbol: String) -> [NewsArticle] {
-        stocks.news.filter { $0.sourceSymbol == symbol || $0.relatedTickers.contains(symbol) }
-    }
-
-    @ViewBuilder
-    private func relatedNewsCard(_ h: Holding) -> some View {
-        let items = Array(relatedNews(h.symbol).prefix(5))
-        if !items.isEmpty {
-            VStack(alignment: .leading, spacing: 0) {
-                Text("Related news").sectionLabelStyle().padding(.bottom, 4)
-                ForEach(items) { article in
-                    Button { if let url = article.url { openURL(url) } } label: {
-                        HStack(spacing: 10) {
-                            Text(article.title).font(.appBody).foregroundStyle(SD.primaryText)
-                                .lineLimit(2).multilineTextAlignment(.leading)
-                            Spacer(minLength: 8)
-                            if !article.publisher.isEmpty {
-                                Text(article.publisher).font(.appFootnote)
-                                    .foregroundStyle(SD.secondaryText).lineLimit(1)
-                            }
-                            Image(systemName: "arrow.up.right").font(.caption2).foregroundStyle(SD.secondaryText)
-                        }
-                        .padding(.vertical, 8).contentShape(Rectangle())
-                    }
-                    .buttonStyle(.plain)
-                    if article.id != items.last?.id { divider }
-                }
-            }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .premiumCard()
-        }
     }
 
     private var divider: some View { Divider().overlay(SD.border) }

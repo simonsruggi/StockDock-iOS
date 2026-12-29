@@ -187,7 +187,9 @@ public class StockService: ObservableObject {
 
     /// Why the news feed is empty, or nil when it simply has no stories.
     @Published public internal(set) var newsProblem: FeedProblem?
-    var lastNewsError: Error?
+    /// Latest stories per symbol, for its detail page (see `ensureNews`).
+    @Published public internal(set) var symbolNews: [String: [NewsArticle]] = [:]
+    var symbolNewsAt: [String: Date] = [:]
     /// How far the rotating news window has advanced across refreshes.
     var newsRotation = 0
 }
