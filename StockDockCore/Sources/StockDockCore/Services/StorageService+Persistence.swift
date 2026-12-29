@@ -22,9 +22,11 @@ extension StorageService {
         cloudKit = service
         cloudSyncOn = true
         // CKSyncEngine fetches on its own only when a push says the database
-        // changed; silent pushes need no permission prompt.
+        // changed; silent pushes need no permission prompt. Deferred because this
+        // can run inside `App.init()`, before `UIApplication.shared` exists, where
+        // the call would be lost without an error.
         #if canImport(UIKit)
-        UIApplication.shared.registerForRemoteNotifications()
+        Task { @MainActor in UIApplication.shared.registerForRemoteNotifications() }
         #endif
         service.start()
         // Push whatever we already have locally (first run / re-enable). Remote
