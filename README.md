@@ -52,7 +52,7 @@ app](https://github.com/simonsruggi/StockDock).
   kinds apart on its own.
 - **iCloud sync with the Mac** — optional and off by default. Turn it on in
   Settings → iCloud here and in Settings → About on the Mac (1.14.1 or later):
-  watchlist, portfolios and settings stay the same on both. When changes
+  watchlist (its order too, since 1.15.0), portfolios and settings stay the same on both. When changes
   arrive from another device, StockDock asks before applying them; say no
   and this device keeps its data and sends it to the others.
 - **News** — headlines for the symbols you follow.

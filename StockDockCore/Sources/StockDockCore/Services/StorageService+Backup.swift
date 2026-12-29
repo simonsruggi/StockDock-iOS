@@ -53,6 +53,8 @@ extension StorageService {
         let applied = applyData(data)
         isLoading = false
         guard applied else { return false }
+        // The restored order also wins over the one on the other devices.
+        arrangeWatchlist()
         saveNow()
         return true
     }

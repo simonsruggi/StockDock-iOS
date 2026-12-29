@@ -110,6 +110,7 @@ extension StorageService {
         var appearanceRaw: String?
         var showNewsTab: Bool?
         var showAllHoursPrices: Bool?
+        var watchlistOrder: [String: Int64]?
     }
 
     func scheduleSave() {
@@ -126,7 +127,7 @@ extension StorageService {
     /// Encodes the full current state to JSON (the same payload written to disk
     /// and synced via iCloud). Every field round-trips so no consumer drops data.
     func snapshotData(pretty: Bool = false) -> Data? {
-        let data = AppData(watchlist: watchlist, portfolios: portfolios, preferredCurrency: preferredCurrency, stockPriceCurrency: stockPriceCurrency, showExtendedHours: showExtendedHours, menuBarDisplay: menuBarDisplay, isinMap: isinMap, fontSizeLevel: fontSizeLevel, fontFamily: fontFamily, alerts: alerts, showCompanyName: showCompanyName, showDayRange: showDayRange, show52WeekBar: show52WeekBar, showAbsoluteChange: showAbsoluteChange, portfolioNotifications: portfolioNotifications, portfolioSnapshots: portfolioSnapshots, discordWebhookURL: discordWebhookURL, discordEnabled: discordEnabled, gainColorHex: gainColorHex, lossColorHex: lossColorHex, menuBarUseSystemColor: menuBarUseSystemColor, percentTwoDecimals: nil, percentDecimals: percentDecimals, valueDecimals: valueDecimals, menuBarHidePercent: menuBarHidePercent, tickerShowName: tickerShowName, watchlistSort: watchlistSort, symbolType: symbolType, appLanguage: appLanguage, advancedPositions: advancedPositions, appearanceRaw: appearanceRaw, showNewsTab: showNewsTab, showAllHoursPrices: showAllHoursPrices)
+        let data = AppData(watchlist: watchlist, portfolios: portfolios, preferredCurrency: preferredCurrency, stockPriceCurrency: stockPriceCurrency, showExtendedHours: showExtendedHours, menuBarDisplay: menuBarDisplay, isinMap: isinMap, fontSizeLevel: fontSizeLevel, fontFamily: fontFamily, alerts: alerts, showCompanyName: showCompanyName, showDayRange: showDayRange, show52WeekBar: show52WeekBar, showAbsoluteChange: showAbsoluteChange, portfolioNotifications: portfolioNotifications, portfolioSnapshots: portfolioSnapshots, discordWebhookURL: discordWebhookURL, discordEnabled: discordEnabled, gainColorHex: gainColorHex, lossColorHex: lossColorHex, menuBarUseSystemColor: menuBarUseSystemColor, percentTwoDecimals: nil, percentDecimals: percentDecimals, valueDecimals: valueDecimals, menuBarHidePercent: menuBarHidePercent, tickerShowName: tickerShowName, watchlistSort: watchlistSort, symbolType: symbolType, appLanguage: appLanguage, advancedPositions: advancedPositions, appearanceRaw: appearanceRaw, showNewsTab: showNewsTab, showAllHoursPrices: showAllHoursPrices, watchlistOrder: watchlistOrder.isEmpty ? nil : watchlistOrder)
         let encoder = JSONEncoder()
         // Only the shareable backup is pretty-printed; the on-disk document
         // stays compact (it's rewritten on every debounced save).
@@ -135,6 +136,7 @@ extension StorageService {
     }
 
     func performSave() {
+        completeWatchlistOrder()
         guard let encoded = snapshotData() else { return }
         // Coordinated write works for both the local file and the iCloud
         // container; on the local-only path it behaves like an atomic write.
@@ -185,6 +187,7 @@ extension StorageService {
         do {
             let decoded = try JSONDecoder().decode(AppData.self, from: data)
             watchlist = decoded.watchlist
+            watchlistOrder = decoded.watchlistOrder ?? [:]
             portfolios = decoded.portfolios
             preferredCurrency = decoded.preferredCurrency ?? "EUR"
             stockPriceCurrency = decoded.stockPriceCurrency ?? ""

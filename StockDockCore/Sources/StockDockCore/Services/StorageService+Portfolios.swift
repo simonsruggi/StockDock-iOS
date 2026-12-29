@@ -12,7 +12,9 @@ extension StorageService {
     }
 
     public func moveWatchlistItem(from source: IndexSet, to destination: Int) {
+        let before = watchlist
         watchlist.move(fromOffsets: source, toOffset: destination)
+        if watchlist != before { arrangeWatchlist() }
     }
 
     public func addPortfolio(name: String) {
