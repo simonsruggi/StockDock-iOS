@@ -22,6 +22,8 @@ public final class PortfolioMonitor {
         var prevValue = 0.0          // total value at yesterday's close
         var holdings: [HoldingLine] = []  // per-symbol breakdown, sorted by day impact
         var hasData = false
+        /// False with every market closed: the day's change is the last session's.
+        var hasTradedToday = false
 
         var dayChangePercent: Double { prevValue > 0 ? (dayChange / prevValue) * 100 : 0 }
     }
@@ -43,10 +45,11 @@ public final class PortfolioMonitor {
         for portfolio in storage.portfolios {
             let notifs = storage.notifications(for: portfolio.id)
             guard !notifs.isEmpty else { continue }
-            let metrics = computeMetrics(portfolio)
+            let metrics = computeMetrics(portfolio, now: now)
             guard metrics.hasData else { continue }
 
             for n in notifs where n.isEnabled {
+                if n.mode != .milestone, !metrics.hasTradedToday { continue }
                 switch n.mode {
                 case .dailyPercent:
                     evaluateDailyStep(n, portfolio: portfolio, today: today,
@@ -76,11 +79,11 @@ public final class PortfolioMonitor {
         let up = step > 0
         let pctStr = String(format: "%+.2f%%", metrics.dayChangePercent)
         let absStr = StorageService.formatAmount(metrics.dayChange, symbol: currSym, signed: true)
-        var body = "Today: \(absStr) (\(pctStr)) — value \(StorageService.formatAmount(metrics.totalValue, symbol: currSym))"
+        var body = String(localized: "Today: \(absStr) (\(pctStr)) — value \(StorageService.formatAmount(metrics.totalValue, symbol: currSym))")
         let lines = breakdownLines(metrics: metrics, currSym: currSym)
         if !lines.isEmpty { body += "\n\n" + lines.joined(separator: "\n") }
         notifier.send(
-            title: "\(portfolio.name) \(up ? "📈" : "📉") \(isPercent ? pctStr : absStr) today",
+            title: String(localized: "\(portfolio.name) \(up ? "📈" : "📉") \(isPercent ? pctStr : absStr) today"),
             body: body,
             identifier: "pf-\(n.id.uuidString)-\(today)-\(Int(step))",
             sentiment: up ? .positive : .negative
@@ -104,7 +107,8 @@ public final class PortfolioMonitor {
         let up = milestone > (n.lastStepUp ?? milestone)
         notifier.send(
             title: "\(portfolio.name) \(up ? "🎯" : "⚠️") \(StorageService.formatAmount(milestone, symbol: currSym, decimals: 0))",
-            body: "Total value \(up ? "crossed above" : "dropped below") \(StorageService.formatAmount(milestone, symbol: currSym, decimals: 0)) — now \(StorageService.formatAmount(metrics.totalValue, symbol: currSym))",
+            body: up ? String(localized: "Total value crossed above \(StorageService.formatAmount(milestone, symbol: currSym, decimals: 0)) — now \(StorageService.formatAmount(metrics.totalValue, symbol: currSym))")
+                     : String(localized: "Total value dropped below \(StorageService.formatAmount(milestone, symbol: currSym, decimals: 0)) — now \(StorageService.formatAmount(metrics.totalValue, symbol: currSym))"),
             identifier: "pf-\(n.id.uuidString)-ms-\(Int(milestone))",
             sentiment: up ? .positive : .negative
         )
@@ -119,11 +123,11 @@ public final class PortfolioMonitor {
         let afterClose = Double(hour) >= n.threshold
         guard PortfolioAlertEvaluator.shouldFireSummary(today: today, lastDay: n.lastDay, isAfterClose: afterClose) else { return }
         let up = metrics.dayChange >= 0
-        var body = "Value \(StorageService.formatAmount(metrics.totalValue, symbol: currSym)) — today \(StorageService.formatAmount(metrics.dayChange, symbol: currSym, signed: true)) (\(String(format: "%+.2f%%", metrics.dayChangePercent)))"
+        var body = String(localized: "Value \(StorageService.formatAmount(metrics.totalValue, symbol: currSym)) — today \(StorageService.formatAmount(metrics.dayChange, symbol: currSym, signed: true)) (\(String(format: "%+.2f%%", metrics.dayChangePercent)))")
         let lines = breakdownLines(metrics: metrics, currSym: currSym)
         if !lines.isEmpty { body += "\n\n" + lines.joined(separator: "\n") }
         notifier.send(
-            title: "\(portfolio.name) — daily summary",
+            title: String(localized: "\(portfolio.name) — daily summary"),
             body: body,
             identifier: "pf-\(n.id.uuidString)-sum-\(today)",
             sentiment: up ? .positive : .negative
@@ -134,7 +138,7 @@ public final class PortfolioMonitor {
 
     // MARK: - Metrics
 
-    private func computeMetrics(_ portfolio: Portfolio) -> Metrics {
+    private func computeMetrics(_ portfolio: Portfolio, now: Date) -> Metrics {
         var m = Metrics()
         // Aggregate by symbol so a portfolio holding the same stock in multiple lots
         // shows a single combined line.
@@ -149,13 +153,17 @@ public final class PortfolioMonitor {
             // signed quantity and leverage so shorts and levered lots contribute
             // correctly.
             let exposure = holding.quantity * holding.effectiveLeverage
-            let contribution = exposure * quote.change * rate
-            let prevClose = quote.price - quote.change
+            // A market that has not opened today adds nothing to today's change.
+            let isToday = quote.hasTradedToday(now: now)
+            let change = isToday ? quote.change : 0
+            let contribution = exposure * change * rate
+            let prevClose = quote.price - change
+            if isToday { m.hasTradedToday = true }
             m.totalValue += value
             m.dayChange += contribution
             m.prevValue += exposure * prevClose * rate
-            var entry = acc[quote.symbol] ?? (quote.changePercent, 0, 0)
-            entry.changePercent = quote.changePercent
+            var entry = acc[quote.symbol] ?? (0, 0, 0)
+            entry.changePercent = isToday ? quote.changePercent : 0
             entry.value += value
             entry.contribution += contribution
             acc[quote.symbol] = entry
@@ -178,7 +186,7 @@ public final class PortfolioMonitor {
             return "\(arrow) \(h.symbol)  \(pct)  ·  \(val)"
         }
         if metrics.holdings.count > limit {
-            lines.append("…and \(metrics.holdings.count - limit) more")
+            lines.append(String(localized: "…and \(metrics.holdings.count - limit) more"))
         }
         return lines
     }

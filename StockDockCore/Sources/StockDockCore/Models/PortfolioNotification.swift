@@ -13,10 +13,10 @@ public enum PortfolioNotificationMode: String, Codable, CaseIterable {
 
     public var label: String {
         switch self {
-        case .dailyPercent: return "Daily move ≥ %"
-        case .dailyAbsolute: return "Daily move ≥ amount"
-        case .dailySummary: return "Daily summary"
-        case .milestone: return "Value milestone"
+        case .dailyPercent: return String(localized: "Daily move ≥ %")
+        case .dailyAbsolute: return String(localized: "Daily move ≥ amount")
+        case .dailySummary: return String(localized: "Daily summary")
+        case .milestone: return String(localized: "Value milestone")
         }
     }
 
@@ -51,10 +51,10 @@ public enum PortfolioNotificationMode: String, Codable, CaseIterable {
 
     public var help: String {
         switch self {
-        case .dailyPercent: return "Get pinged once when today's gain or loss first reaches ±this percentage — at most once up and once down per day."
-        case .dailyAbsolute: return "Get pinged once when today's gain or loss first reaches ±this amount — at most once up and once down per day."
-        case .dailySummary: return "One recap per day after this hour: total value, today's P&L and the biggest mover."
-        case .milestone: return "Get pinged when the total value crosses a new multiple of this amount."
+        case .dailyPercent: return String(localized: "Get pinged once when today's gain or loss first reaches ±this percentage — at most once up and once down per day.")
+        case .dailyAbsolute: return String(localized: "Get pinged once when today's gain or loss first reaches ±this amount — at most once up and once down per day.")
+        case .dailySummary: return String(localized: "One recap per day after this hour: total value, today's P&L and the biggest mover.")
+        case .milestone: return String(localized: "Get pinged when the total value crosses a new multiple of this amount.")
         }
     }
 }

@@ -54,9 +54,9 @@ enum WatchlistOrdering {
     static func sortLabel(for mode: String) -> String {
         switch mode {
         case "alpha": return "A–Z"
-        case "type": return "Type"
-        case "performance": return "Performance"
-        default: return "Manual"
+        case "type": return String(localized: "Type")
+        case "performance": return String(localized: "Performance")
+        default: return String(localized: "Manual")
         }
     }
 }

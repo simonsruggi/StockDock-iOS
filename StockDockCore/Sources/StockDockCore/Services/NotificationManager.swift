@@ -112,8 +112,8 @@ public final class AlertMonitor {
             case .priceBelow, .dailyChangeDown, .near52WeekLow: sentiment = .negative
             }
             notifier.send(
-                title: "\(alert.symbol) alert",
-                body: "\(AlertEvaluator.describe(alert, currencySymbol: currency)) — now \(priceStr)",
+                title: String(localized: "\(alert.symbol) alert"),
+                body: String(localized: "\(AlertEvaluator.describe(alert, currencySymbol: currency)) — now \(priceStr)"),
                 identifier: alert.id.uuidString,
                 sentiment: sentiment
             )

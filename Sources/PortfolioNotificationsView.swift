@@ -90,7 +90,7 @@ struct PortfolioNotificationsView: View {
         case .currency:
             return "\u{2265} \(currencySymbol)\(StorageService.formatNumber(notification.threshold, decimals: 0))"
         case .hour:
-            return "After \(Int(notification.threshold)):00"
+            return String(localized: "After \(Int(notification.threshold)):00")
         }
     }
 
@@ -137,9 +137,9 @@ struct PortfolioNotificationsView: View {
 
     private var thresholdLabel: String {
         switch mode.thresholdKind {
-        case .percent: return "Move"
-        case .currency: return "Amount"
-        case .hour: return "Hour"
+        case .percent: return String(localized: "Move")
+        case .currency: return String(localized: "Amount")
+        case .hour: return String(localized: "Hour")
         }
     }
 

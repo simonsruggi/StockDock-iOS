@@ -236,7 +236,7 @@ struct NotificationCenterView: View {
         switch rule.mode.thresholdKind {
         case .percent: return "\(rule.mode.label) · ≥ \(String(format: "%.1f", rule.threshold))%"
         case .currency: return "\(rule.mode.label) · ≥ \(currency)\(StorageService.formatNumber(rule.threshold, decimals: 0))"
-        case .hour: return "\(rule.mode.label) · after \(Int(rule.threshold)):00"
+        case .hour: return "\(rule.mode.label) · " + String(localized: "after \(Int(rule.threshold)):00")
         }
     }
 

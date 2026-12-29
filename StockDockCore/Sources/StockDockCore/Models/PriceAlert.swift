@@ -28,12 +28,12 @@ public enum AlertCondition: String, Codable, CaseIterable {
     /// Short label for pickers.
     public var label: String {
         switch self {
-        case .priceAbove: return "Price rises above"
-        case .priceBelow: return "Price drops below"
-        case .dailyChangeUp: return "Daily change up by"
-        case .dailyChangeDown: return "Daily change down by"
-        case .near52WeekHigh: return "Near 52-week high"
-        case .near52WeekLow: return "Near 52-week low"
+        case .priceAbove: return String(localized: "Price rises above")
+        case .priceBelow: return String(localized: "Price drops below")
+        case .dailyChangeUp: return String(localized: "Daily change up by")
+        case .dailyChangeDown: return String(localized: "Daily change down by")
+        case .near52WeekHigh: return String(localized: "Near 52-week high")
+        case .near52WeekLow: return String(localized: "Near 52-week low")
         }
     }
 

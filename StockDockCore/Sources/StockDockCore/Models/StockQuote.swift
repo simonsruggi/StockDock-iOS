@@ -86,6 +86,13 @@ public struct StockQuote: Identifiable, Codable, Equatable {
         return min(max(pos, 0), 1)
     }
 
+    /// True when the day's change belongs to today. On weekends, on holidays and
+    /// before the opening it is still the one of the last session.
+    public func hasTradedToday(now: Date = Date(), calendar: Calendar = .current) -> Bool {
+        guard let regularMarketTime else { return true }
+        return calendar.isDate(regularMarketTime, inSameDayAs: now)
+    }
+
     /// La sessione dichiarata dal server nell'ultima risposta ricevuta.
     public var serverSession: MarketSession { MarketSession(stateCode: marketState) }
 
