@@ -5,20 +5,20 @@ import UniformTypeIdentifiers
 import StockDockCore
 
 struct SettingsView: View {
-    @EnvironmentObject private var storage: StorageService
+    @EnvironmentObject var storage: StorageService
     @Environment(\.openURL) private var openURL
 
     /// Il file arriva al foglio con l'apertura (`sheet(item:)`): con un Bool a parte,
     /// su iPhone il foglio poteva partire con l'URL ancora nil, cioe' vuoto.
-    @State private var exportFile: ExportFile?
-    @State private var isImporting = false
-    @State private var importResultMessage: String?
-    @State private var showImportResult = false
+    @State var exportFile: ExportFile?
+    @State var isImporting = false
+    @State var importResultMessage: String?
+    @State var showImportResult = false
     @State private var showResetConfirm = false
     @State private var showSponsorChoice = false
     /// Backup bytes waiting for the user to confirm the (destructive) restore.
-    @State private var pendingBackup: Data?
-    @State private var showRestoreConfirm = false
+    @State var pendingBackup: Data?
+    @State var showRestoreConfirm = false
     /// Shown once when the launch found an unreadable document and quarantined it.
     @State private var showCorruptNotice = false
 
@@ -279,21 +279,6 @@ struct SettingsView: View {
         .listRowBackground(SD.card)
     }
 
-    @ViewBuilder private var dataSection: some View {
-        Section {
-            Button("Export backup") { exportBackup() }
-            Button("Export portfolios only") { exportPortfolios() }
-            Button("Import…") { isImporting = true }
-        } header: {
-            Text("Backup").sectionLabelStyle()
-        } footer: {
-            Text("A backup holds your watchlist, portfolios, alerts and settings — everything needed to move to a new iPhone. Import detects which kind of file you picked.")
-                .font(.appFootnote)
-                .foregroundStyle(SD.secondaryText)
-        }
-        .listRowBackground(SD.card)
-    }
-
     @ViewBuilder private var supportSection: some View {
         Section {
             VStack(alignment: .leading, spacing: 4) {
@@ -347,75 +332,11 @@ struct SettingsView: View {
     private var notificationsSummary: String {
         let alerts = storage.alerts.count
         let notifs = storage.portfolioNotifications.values.reduce(0) { $0 + $1.count }
-        if alerts == 0 && notifs == 0 { return "Add price & portfolio alerts" }
+        if alerts == 0 && notifs == 0 { return String(localized: "Add price & portfolio alerts") }
         var parts: [String] = []
-        if alerts > 0 { parts.append("\(alerts) alert\(alerts == 1 ? "" : "s")") }
-        if notifs > 0 { parts.append("\(notifs) portfolio rule\(notifs == 1 ? "" : "s")") }
+        if alerts > 0 { parts.append(String(localized: "Alerts: \(alerts)")) }
+        if notifs > 0 { parts.append(String(localized: "Portfolio rules: \(notifs)")) }
         return parts.joined(separator: " · ")
-    }
-
-    /// Whole-document backup — the only way to move a watchlist off the device
-    /// now that iCloud sync is off.
-    private func exportBackup() {
-        guard let data = storage.exportBackup() else { return }
-        share(data, named: "StockDock-backup.json")
-    }
-
-    private func exportPortfolios() {
-        guard let data = storage.exportPortfolios(storage.portfolios) else { return }
-        share(data, named: "StockDock-portfolios.json")
-    }
-
-    private func share(_ data: Data, named name: String) {
-        let url = FileManager.default.temporaryDirectory.appendingPathComponent(name)
-        do {
-            try data.write(to: url, options: .atomic)
-            exportFile = ExportFile(url: url)
-        } catch {
-            importResultMessage = String(localized: "Could not prepare the file for export.")
-            showImportResult = true
-        }
-    }
-
-    private func handleImportResult(_ result: Result<URL, Error>) {
-        guard case .success(let url) = result else {
-            importResultMessage = String(localized: "Could not import the selected file.")
-            showImportResult = true
-            return
-        }
-        let didAccess = url.startAccessingSecurityScopedResource()
-        defer { if didAccess { url.stopAccessingSecurityScopedResource() } }
-        guard let data = try? Data(contentsOf: url) else {
-            importResultMessage = String(localized: "Could not read the selected file.")
-            showImportResult = true
-            return
-        }
-        // A full backup replaces everything (destructive → confirm first); a
-        // portfolios-only export merges. Detected from the payload so the user
-        // never has to know which button produced the file.
-        if StorageService.isBackup(data) {
-            pendingBackup = data
-            showRestoreConfirm = true
-        } else if let imported = storage.importPortfolios(from: data) {
-            // Regenerates UUIDs + de-dups names to avoid id collisions on re-import.
-            storage.mergeImportedPortfolios(imported)
-            importResultMessage = String(localized: "Imported \(imported.count) portfolios.")
-            showImportResult = true
-        } else {
-            importResultMessage = String(localized: "That file isn't a StockDock backup or portfolio export.")
-            showImportResult = true
-        }
-    }
-
-    private func restorePendingBackup() {
-        guard let data = pendingBackup else { return }
-        pendingBackup = nil
-        if storage.importBackup(from: data) {
-            importResultMessage = String(localized: "Backup restored.")
-        } else {
-            importResultMessage = String(localized: "That backup could not be read.")
-        }
-        showImportResult = true
     }
 
     // MARK: - Color bindings

@@ -46,8 +46,10 @@ app](https://github.com/simonsruggi/StockDock).
   (and the chart's value axis) in the app and in the portfolio widget.
 - **Backup** — Settings → Backup exports the whole document (watchlist,
   portfolios, alerts, notification rules, settings, history) as one JSON file,
-  and imports it back on another device. A portfolios-only export is kept for
-  sharing a single portfolio; Import tells the two apart on its own.
+  and imports it back on another device. Portfolios and watchlist
+  can also be exported on their own, and those files work in the Mac app too:
+  importing one adds what's missing and leaves the rest alone. Import tells the
+  kinds apart on its own.
 - **iCloud sync with the Mac** — optional and off by default. Turn it on in
   Settings → iCloud here and in Settings → About on the Mac (1.14.1 or later):
   watchlist, portfolios and settings stay the same on both. When changes
