@@ -34,8 +34,8 @@ struct PriceChartView: View {
         return rawPoints.map { PricePoint(date: $0.date, close: $0.close * rate) }
     }
 
-    /// Date under the finger while scrubbing; nil when not scrubbing.
-    @State private var selectedDate: Date?
+    /// Sample under the finger while scrubbing.
+    @State private var cursor = ChartCursor()
     /// Committed zoom factor: 1 = whole range visible, 8 = one eighth of it.
     @State private var zoom: Double = 1
     /// Live pinch multiplier, folded into `zoom` when the gesture ends.
@@ -48,7 +48,7 @@ struct PriceChartView: View {
     // MARK: - Windowing
 
     private var fullSpan: TimeInterval {
-        guard let first = points.first?.date, let last = points.last?.date else { return 0 }
+        guard let first = rawPoints.first?.date, let last = rawPoints.last?.date else { return 0 }
         return max(last.timeIntervalSince(first), 60)
     }
 
@@ -62,7 +62,7 @@ struct PriceChartView: View {
 
     /// Points inside the visible window — drives the Y scale so a zoomed slice
     /// fills the plot instead of sitting flat inside the full-range scale.
-    private var visiblePoints: [PricePoint] {
+    private func visiblePoints(of points: [PricePoint]) -> [PricePoint] {
         guard isZoomed, scrollDate > .distantPast else { return points }
         let end = scrollDate.addingTimeInterval(visibleSpan)
         let start = scrollDate
@@ -70,23 +70,22 @@ struct PriceChartView: View {
         return slice.count >= 2 ? slice : points
     }
 
-    private var yDomain: ClosedRange<Double> {
-        ChartDomain.padded(visiblePoints.map(\.close)) ?? 0...1
-    }
-
-    /// The point nearest the scrub position.
-    private var selectedPoint: PricePoint? {
-        guard let selectedDate, !points.isEmpty else { return nil }
-        return points.min {
-            abs($0.date.timeIntervalSince(selectedDate)) < abs($1.date.timeIntervalSince(selectedDate))
+    /// Snaps the scrub position to the nearest sample.
+    private func scrub(to date: Date?) {
+        let sample = date.flatMap { date in
+            rawPoints.min { abs($0.date.timeIntervalSince(date)) < abs($1.date.timeIntervalSince(date)) }
         }
+        cursor.move(to: sample.map { ValuePoint(date: $0.date, value: $0.close * rate) })
     }
 
     // MARK: - Body
 
     var body: some View {
+        // Read once per redraw and handed down: each read of `points` copies the series, and
+        // the marks below run once per point.
+        let points = points
         VStack(alignment: .leading, spacing: 6) {
-            chart
+            chart(points)
                 .frame(height: height)
             hint
         }
@@ -94,12 +93,12 @@ struct PriceChartView: View {
         .onChange(of: rawPoints.count) { _, _ in resetZoom() }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("Price chart"))
-        .accessibilityValue(Text(accessibilitySummary))
+        .accessibilityValue(Text(accessibilitySummary(of: points)))
     }
 
-    @ViewBuilder
-    private var chart: some View {
-        Chart {
+    private func chart(_ points: [PricePoint]) -> some View {
+        let yDomain = ChartDomain.padded(visiblePoints(of: points).map(\.close)) ?? 0...1
+        return Chart {
             ForEach(points) { point in
                 // Anchored to the bottom of the visible domain rather than to
                 // zero: a zero baseline puts most of the mark below the plot, so
@@ -117,18 +116,6 @@ struct PriceChartView: View {
                     .foregroundStyle(color)
                     .lineStyle(StrokeStyle(lineWidth: 2, lineCap: .round, lineJoin: .round))
                     .interpolationMethod(.monotone)
-            }
-            if let sel = selectedPoint {
-                RuleMark(x: .value("Date", sel.date))
-                    .foregroundStyle(SD.border)
-                    .lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
-                    .annotation(position: .top, spacing: 4,
-                                overflowResolution: .init(x: .fit(to: .chart), y: .disabled)) {
-                        scrubTooltip(sel)
-                    }
-                PointMark(x: .value("Date", sel.date), y: .value("Price", sel.close))
-                    .foregroundStyle(color)
-                    .symbolSize(70)
             }
         }
         .chartYScale(domain: yDomain)
@@ -153,7 +140,10 @@ struct PriceChartView: View {
                 }
             }
         }
-        .chartXSelection(value: $selectedDate)
+        .chartXSelection(value: Binding(get: { nil }, set: scrub))
+        .chartOverlay { proxy in
+            ChartCrosshair(cursor: cursor, proxy: proxy, color: color, bubble: scrubTooltip)
+        }
         // Only while zoomed: a visible domain equal to the full span still puts
         // the chart in its scrollable layout, which draws past the plot bounds
         // and spills outside the card.
@@ -195,8 +185,8 @@ struct PriceChartView: View {
 
     private func resetZoom() {
         zoom = 1
-        scrollDate = points.first?.date ?? .distantPast
-        selectedDate = nil
+        scrollDate = rawPoints.first?.date ?? .distantPast
+        cursor.move(to: nil)
     }
 
     @ViewBuilder
@@ -213,7 +203,7 @@ struct PriceChartView: View {
 
     /// VoiceOver can't trace a line, so it gets the shape in words: span, ends
     /// and extremes.
-    private var accessibilitySummary: String {
+    private func accessibilitySummary(of points: [PricePoint]) -> String {
         guard let first = points.first, let last = points.last else {
             return String(localized: "No data")
         }
@@ -243,9 +233,9 @@ struct PriceChartView: View {
     }
 
     @ViewBuilder
-    private func scrubTooltip(_ p: PricePoint) -> some View {
+    private func scrubTooltip(_ p: ValuePoint) -> some View {
         VStack(spacing: 1) {
-            Text(StorageService.formatNumber(p.close, decimals: decimals))
+            Text(StorageService.formatNumber(p.value, decimals: decimals))
                 .font(.appNumber(12))
                 .foregroundStyle(SD.primaryText)
             Text(isIntraday
